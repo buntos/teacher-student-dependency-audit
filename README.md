@@ -3,7 +3,7 @@
 Code, synthetic test constructions and saved aggregate evidence for a **post hoc audit of information dependencies in teacher–student (distillation) pipelines**. In these pipelines the predictions of one model become the training targets of another.
 
 **Status:**
-- Research software, release `v0.1.0`; not production-ready.
+- Research software, release `v0.1.1`; not production-ready.
 - It accompanies an **unpublished** manuscript. No DOI or publication venue exists yet.
 - The repository holds a curated public subset of the author's reproducibility package (see [Provenance](#provenance)).
 
@@ -76,6 +76,7 @@ Paths are kept exactly as in the incoming package, because imports and verificat
 | `tools/` | New in this repository: provenance, protocol-identity and portable independent-replay checks; manifest builder |
 | `provenance/`, `manifest_sha256.json`, `evidence_source_manifest.json` | Provenance records (see [Provenance](#provenance)) |
 | `docs/REPRODUCIBILITY.md` | Evidence classes, inputs that are not distributed, checks executed, limits |
+| `CHANGELOG.md` | Release history, including the documentation-only v0.1.1 correction |
 
 ---
 
@@ -192,7 +193,8 @@ Evidence class (see `docs/REPRODUCIBILITY.md` §1):
 | Medical: in B2w the final recipient was in the generating fit for 13,756 of 21,000 targets per pipeline (5 repeats × 5 folds of one cohort; overlapping instances) | H | `evidence/structural_v2_per_fold.csv` | same |
 | Medical upstream A for B2: 9/25 folds `violated` and 16/25 `unknown`. The violations are conditional on a reconstructed QC edge | H | `evidence/structural_v2_per_fold.csv`, `evidence/upstream_flagged_folds.csv` | same |
 | Repeat 0, B2w donor maps: recipients in the donor fit for W0 (historical) 2,768/4,200; W1 0; W1d 0. AUROC equals the reference | H/R | `evidence/repeat0_b2w.csv` | same |
-| Fixed-prediction diagnostic: median absolute soft-target change at T = 2 / 4, for example B2 LOSO 0.039 / 0.021 and A6 LOSO 0.066 / 0.044, medians over 20 fold × key units (4,200 target instances in total). Reconstructed targets only; no student effect | R | `evidence/diag_targets.csv`, `assets/figure4_unit_data.csv` | same |
+| Recipient-block-excluded selection using LOSO: median absolute soft-target change relative to the reference targets. B2: 0.039 at T = 2, 0.021 at T = 4. A6: 0.066 at T = 2, 0.044 at T = 4. Medians over 20 fold × key unit-level medians, with 4,200 target instances per teacher and comparison. Reconstructed targets only; no student effect | R | `evidence/diag_targets.csv` (`loso_vs_ref`), `assets/figure4_unit_data.csv` | same |
+| Fixed-prediction selection diagnostic: median absolute soft-target change relative to the reference targets. B2: 0.018 at T = 2, 0.010 at T = 4. A6: 0.034 at T = 2, 0.021 at T = 4. Medians over 20 fold × key unit-level medians, with 4,200 target instances per teacher and comparison. Reconstructed targets only; not strict cross-fitting and not a causal decomposition; no student effect | R | `evidence/diag_targets.csv` (`diag_vs_ref`), `assets/figure4_unit_data.csv` | same |
 | The frozen protocols match their freeze records | P | `revision_evidence/protocol_identity.json` | `python -B tools/verify_protocols.py` |
 
 ---
@@ -241,7 +243,7 @@ No third-party code is vendored. Third-party data are not redistributed.
 
 ## Release and citation
 
-- **Release:** `v0.1.0`, the evidence snapshot identified by its tag and commit.
+- **Release:** `v0.1.1`, the evidence snapshot identified by its tag and commit. It is a documentation-only patch of `v0.1.0`; the code and evidence files are unchanged (see `CHANGELOG.md`). `v0.1.0` and its assets remain available.
 - **Release asset:** a curated ZIP of this tree (`git archive` of the tag). A `.sha256` checksum file is attached alongside it, and `manifest_sha256.json` inside the ZIP lists every file.
 - **Citation:** `CITATION.cff`.
 - **Author:** Buntovskyi V. S., Kharkiv National University of Radio Electronics, ORCID [0009-0003-7262-5763](https://orcid.org/0009-0003-7262-5763).

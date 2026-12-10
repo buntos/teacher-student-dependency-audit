@@ -13,7 +13,7 @@ authors:
     given-names: "V. S."
     affiliation: "Kharkiv National University of Radio Electronics"
     orcid: "https://orcid.org/0009-0003-7262-5763"
-version: 0.1.0
+version: 0.1.1
 date-released: "2026-12-10"
 repository-code: "https://github.com/buntos/teacher-student-dependency-audit"
 keywords:
