@@ -1,0 +1,121 @@
+{
+  "archive_manifest": "not assembled yet (authoring only)",
+  "pinned_project_files_verified": 37,
+  "small_coverage": {
+    "scenarios": 11,
+    "targets": 135,
+    "property_cells": 945,
+    "Full_mismatches": 0
+  },
+  "repeat0_donors": {
+    "W0": {
+      "instances": 4200,
+      "recipient_in_fit": 2768,
+      "self_donors": 36,
+      "same_site_excl_self": 509
+    },
+    "W1": {
+      "instances": 4200,
+      "recipient_in_fit": 0,
+      "self_donors": 138,
+      "same_site_excl_self": 1449
+    },
+    "W1d": {
+      "instances": 4200,
+      "recipient_in_fit": 0,
+      "self_donors": 0,
+      "same_site_excl_self": 1458
+    }
+  },
+  "target_denominators": {
+    "v2": {
+      "B2": 21000,
+      "A6": 21000,
+      "A5": 21000,
+      "B2w": 21000,
+      "A4": 21000
+    },
+    "sb1": {
+      "B2": 21000,
+      "B2w": 21000,
+      "A7": 21000,
+      "C_K8": 63000,
+      "C_K16": 63000,
+      "C_K32": 63000
+    }
+  },
+  "conditional_upstream_flagged_folds": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "saved_target_aggregates": {
+    "B2/loso_vs_ref": {
+      "units": 20,
+      "instances": 4200,
+      "T2": 0.039,
+      "T4": 0.021,
+      "rho": 0.956,
+      "C_changes": 41
+    },
+    "B2/diag_vs_ref": {
+      "units": 20,
+      "instances": 4200,
+      "T2": 0.018,
+      "T4": 0.01,
+      "rho": 0.984,
+      "C_changes": 31
+    },
+    "A6/loso_vs_ref": {
+      "units": 20,
+      "instances": 4200,
+      "T2": 0.066,
+      "T4": 0.044,
+      "rho": 0.889,
+      "C_changes": 52
+    },
+    "A6/diag_vs_ref": {
+      "units": 20,
+      "instances": 4200,
+      "T2": 0.034,
+      "T4": 0.021,
+      "rho": 0.944,
+      "C_changes": 43
+    }
+  },
+  "all_consistent": true,
+  "scope": "Saved evidence, file identity and arithmetic only; no model code executed"
+}

@@ -1,0 +1,7 @@
+{
+  "historical_script_unmodified": true,
+  "exact_result_bytes_match": true,
+  "historical_result_sha256": "b13c26ca7dfb7400752427835b2afed87ac5102bdd4d602bcb02411c88537ae0",
+  "recomputed_result_sha256": "b13c26ca7dfb7400752427835b2afed87ac5102bdd4d602bcb02411c88537ae0",
+  "scope": "Historical fixture verification only, not independent validation of checker v3 or a medical rerun"
+}

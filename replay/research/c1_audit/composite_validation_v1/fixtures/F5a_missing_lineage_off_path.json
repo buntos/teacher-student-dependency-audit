@@ -1,0 +1,1308 @@
+{
+ "fixture": "F5a_missing_lineage_off_path",
+ "protocol": "CV1-PROTOCOL v1.0",
+ "graph": {
+  "sites": [
+   "S0",
+   "S0",
+   "S0",
+   "S1",
+   "S1",
+   "S1",
+   "S2",
+   "S2",
+   "S2",
+   "S3",
+   "S3",
+   "S3"
+  ],
+  "held_out": [
+   9,
+   10,
+   11
+  ],
+  "ops": [
+   {
+    "id": "outer_membership",
+    "cat": "membership",
+    "pooled": true,
+    "parents": [],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "U:features",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [],
+    "label": [],
+    "R": [],
+    "W": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "scope": "upstream",
+    "consumes": {},
+    "lineage": {
+     "state": "missing",
+     "boundary": null,
+     "why": "upstream feature extraction: reads not documented"
+    }
+   },
+   {
+    "id": "teacher_assignment",
+    "cat": "teacher_assignment",
+    "pooled": true,
+    "parents": [
+     "outer_membership"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:c0:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:c0:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b0:c0:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:c1:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:c1:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b0:c1:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:c0:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:c0:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b1:c0:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     3,
+     4,
+     5
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:c1:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:c1:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b1:c1:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     3,
+     4,
+     5
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:c0:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:c0:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b2:c0:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:c1:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:c1:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b2:c1:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:select",
+    "cat": "select",
+    "pooled": true,
+    "parents": [
+     "T:b0:c0:pred",
+     "T:b0:c1:pred",
+     "T:b1:c0:pred",
+     "T:b1:c1:pred",
+     "T:b2:c0:pred",
+     "T:b2:c1:pred"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:target",
+    "cat": "target_construct",
+    "pooled": false,
+    "parents": [
+     "T:select",
+     "T:b0:c0:pred"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:target",
+    "cat": "target_construct",
+    "pooled": false,
+    "parents": [
+     "T:select",
+     "T:b1:c0:pred"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     3,
+     4,
+     5
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:target",
+    "cat": "target_construct",
+    "pooled": false,
+    "parents": [
+     "T:select",
+     "T:b2:c0:pred"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "S:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "U:features",
+     "T:b0:target",
+     "T:b1:target",
+     "T:b2:target"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "S:pred",
+    "cat": "predict",
+    "pooled": false,
+    "parents": [
+     "S:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     9,
+     10,
+     11
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "EVAL",
+    "cat": "evaluate",
+    "pooled": true,
+    "parents": [
+     "S:pred"
+    ],
+    "label": [
+     9,
+     10,
+     11
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   }
+  ],
+  "targets": [
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 0,
+    "op": "T:b0:target",
+    "gen": [
+     "T:b0:c0:fit"
+    ],
+    "source": 0,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 1,
+    "op": "T:b0:target",
+    "gen": [
+     "T:b0:c0:fit"
+    ],
+    "source": 1,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 2,
+    "op": "T:b0:target",
+    "gen": [
+     "T:b0:c0:fit"
+    ],
+    "source": 2,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 3,
+    "op": "T:b1:target",
+    "gen": [
+     "T:b1:c0:fit"
+    ],
+    "source": 3,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 4,
+    "op": "T:b1:target",
+    "gen": [
+     "T:b1:c0:fit"
+    ],
+    "source": 4,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 5,
+    "op": "T:b1:target",
+    "gen": [
+     "T:b1:c0:fit"
+    ],
+    "source": 5,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 6,
+    "op": "T:b2:target",
+    "gen": [
+     "T:b2:c0:fit"
+    ],
+    "source": 6,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 7,
+    "op": "T:b2:target",
+    "gen": [
+     "T:b2:c0:fit"
+    ],
+    "source": 7,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 8,
+    "op": "T:b2:target",
+    "gen": [
+     "T:b2:c0:fit"
+    ],
+    "source": 8,
+    "generator_status": "identified"
+   }
+  ]
+ },
+ "spec": {
+  "site": {
+   "0": "S0",
+   "1": "S0",
+   "2": "S0",
+   "3": "S1",
+   "4": "S1",
+   "5": "S1",
+   "6": "S2",
+   "7": "S2",
+   "8": "S2",
+   "9": "S3",
+   "10": "S3",
+   "11": "S3"
+  },
+  "held_out": [
+   9,
+   10,
+   11
+  ],
+  "categories": {
+   "T:select": "select",
+   "T:b0:target": "target_construct",
+   "T:b1:target": "target_construct",
+   "T:b2:target": "target_construct",
+   "U:features": "apply",
+   "teacher_assignment": "teacher_assignment",
+   "T:b0:c0:pred": "apply",
+   "T:b0:c1:pred": "apply",
+   "T:b1:c0:pred": "apply",
+   "T:b1:c1:pred": "apply",
+   "T:b2:c0:pred": "apply",
+   "T:b2:c1:pred": "apply",
+   "T:b0:c0:fit": "model_fit",
+   "T:b0:c1:fit": "model_fit",
+   "T:b1:c0:fit": "model_fit",
+   "T:b1:c1:fit": "model_fit",
+   "T:b2:c0:fit": "model_fit",
+   "T:b2:c1:fit": "model_fit",
+   "T:b0:pred": "apply",
+   "T:b1:pred": "apply",
+   "T:b2:pred": "apply",
+   "T:b0:fit": "model_fit",
+   "T:b1:fit": "model_fit",
+   "T:b2:fit": "model_fit"
+  },
+  "fits": {
+   "T:b0:c0:fit": {
+    "rows": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "complete": true
+   },
+   "T:b1:c0:fit": {
+    "rows": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "complete": true
+   },
+   "T:b2:c0:fit": {
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true
+   }
+  },
+  "targets": [
+   {
+    "arm": "B2",
+    "recipient": 0,
+    "source": 0,
+    "generator": [
+     "T:b0:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b0:target",
+      "T:select"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b1:c0:pred",
+      "T:b1:c0:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b1:c1:pred",
+      "T:b1:c1:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b2:c0:pred",
+      "T:b2:c0:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b2:c1:pred",
+      "T:b2:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b0:target",
+      "T:b0:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 1,
+    "source": 1,
+    "generator": [
+     "T:b0:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b0:target",
+      "T:select"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b1:c0:pred",
+      "T:b1:c0:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b1:c1:pred",
+      "T:b1:c1:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b2:c0:pred",
+      "T:b2:c0:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b2:c1:pred",
+      "T:b2:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b0:target",
+      "T:b0:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 2,
+    "source": 2,
+    "generator": [
+     "T:b0:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b0:target",
+      "T:select"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b1:c0:pred",
+      "T:b1:c0:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b1:c1:pred",
+      "T:b1:c1:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b2:c0:pred",
+      "T:b2:c0:fit"
+     ],
+     [
+      "T:b0:target",
+      "T:select",
+      "T:b2:c1:pred",
+      "T:b2:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b0:target",
+      "T:b0:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 3,
+    "source": 3,
+    "generator": [
+     "T:b1:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b1:target",
+      "T:select"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b0:c0:pred",
+      "T:b0:c0:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b0:c1:pred",
+      "T:b0:c1:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b2:c0:pred",
+      "T:b2:c0:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b2:c1:pred",
+      "T:b2:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b1:target",
+      "T:b1:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 4,
+    "source": 4,
+    "generator": [
+     "T:b1:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b1:target",
+      "T:select"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b0:c0:pred",
+      "T:b0:c0:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b0:c1:pred",
+      "T:b0:c1:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b2:c0:pred",
+      "T:b2:c0:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b2:c1:pred",
+      "T:b2:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b1:target",
+      "T:b1:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 5,
+    "source": 5,
+    "generator": [
+     "T:b1:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b1:target",
+      "T:select"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b0:c0:pred",
+      "T:b0:c0:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b0:c1:pred",
+      "T:b0:c1:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b2:c0:pred",
+      "T:b2:c0:fit"
+     ],
+     [
+      "T:b1:target",
+      "T:select",
+      "T:b2:c1:pred",
+      "T:b2:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b1:target",
+      "T:b1:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 6,
+    "source": 6,
+    "generator": [
+     "T:b2:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b2:target",
+      "T:select"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b0:c0:pred",
+      "T:b0:c0:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b0:c1:pred",
+      "T:b0:c1:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b1:c0:pred",
+      "T:b1:c0:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b1:c1:pred",
+      "T:b1:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b2:target",
+      "T:b2:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 7,
+    "source": 7,
+    "generator": [
+     "T:b2:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b2:target",
+      "T:select"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b0:c0:pred",
+      "T:b0:c0:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b0:c1:pred",
+      "T:b0:c1:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b1:c0:pred",
+      "T:b1:c0:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b1:c1:pred",
+      "T:b1:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b2:target",
+      "T:b2:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   },
+   {
+    "arm": "B2",
+    "recipient": 8,
+    "source": 8,
+    "generator": [
+     "T:b2:c0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:b2:target",
+      "T:select"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b0:c0:pred",
+      "T:b0:c0:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b0:c1:pred",
+      "T:b0:c1:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b1:c0:pred",
+      "T:b1:c0:fit"
+     ],
+     [
+      "T:b2:target",
+      "T:select",
+      "T:b1:c1:pred",
+      "T:b1:c1:fit"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:b2:target",
+      "T:b2:c0:pred",
+      "U:features"
+     ]
+    ],
+    "derivation": "fit rows exclude block -> patient/site supported; pooled selection reads all partition labels (incl. recipient) and is uncut in broad and fixed_partitions, cut in fixed_partitions_and_selection; U:features (missing lineage, never cut) is reached in every view -> fixed_partitions_and_selection becomes unknown, violated views keep a coverage gap; fit/site exclusion unaffected because the generator fits themselves are complete"
+   }
+  ],
+  "label_ancestry_derivation": "as F4a plus an uncut gap path to U:features",
+  "outer": {
+   "run": {
+    "violating_ops": [],
+    "incomplete_ops": []
+   },
+   "upstream": {
+    "violating_ops": [],
+    "incomplete_ops": [
+     "U:features"
+    ]
+   },
+   "derivation": "no consumption of rows 9-11; the only incomplete in-scope op is upstream"
+  }
+ }
+}

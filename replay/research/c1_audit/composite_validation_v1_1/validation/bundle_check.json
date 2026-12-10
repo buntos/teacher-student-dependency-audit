@@ -1,0 +1,64 @@
+{
+ "bundle_zip": "c1_composite_validation_v1_1_bundle.zip",
+ "bundle_zip_sha256": "0851a8671b8e198374efd3fd59733acb31f4a1ae193ee2724a2294d09247aa25",
+ "procedure": "extracted into an empty temporary directory; MANIFEST.sha256 verified (85 entries, 0 failures); runner and gate tests executed from inside the bundle with --research-root research (project .venv interpreter; not a clean environment)",
+ "runner": {
+  "exit_code": 0,
+  "verdict": "PASS",
+  "failed": [],
+  "skipped": [],
+  "version_warnings": []
+ },
+ "byte_equal_to_v1": {
+  "expected_tierS.json": true,
+  "expected_tierL.json": true,
+  "tierL_export.json": true,
+  "per_instance_tierS.csv": true,
+  "tierL_B_per_instance.csv": true
+ },
+ "scientific_sections_equal_to_v1": {
+  "tierS": true,
+  "tierL_B": true,
+  "tierL_consistency": true,
+  "cv4": true,
+  "summary": true
+ },
+ "gate_scenarios_in_bundle": {
+  "pass_full": {
+   "exit": 0,
+   "verdict": "PASS",
+   "ok": true
+  },
+  "pass_portable_copy": {
+   "exit": 0,
+   "verdict": "PASS",
+   "ok": true
+  },
+  "injected_mismatch": {
+   "exit": 1,
+   "verdict": "FAIL",
+   "ok": true
+  },
+  "coverage_vacuous": {
+   "exit": 1,
+   "verdict": "FAIL",
+   "ok": true
+  },
+  "missing_dependency": {
+   "exit": 3,
+   "verdict": "DEPENDENCY_MISSING",
+   "ok": true
+  },
+  "hash_mismatch": {
+   "exit": 4,
+   "verdict": "DEPENDENCY_HASH_MISMATCH",
+   "ok": true
+  },
+  "skip_tier": {
+   "exit": 2,
+   "verdict": "INCOMPLETE",
+   "ok": true
+  }
+ },
+ "gate_scenarios_all_ok": true
+}

@@ -1,0 +1,14 @@
+{
+ "checked_build": "c1_composite_validation_v1_1_bundle.zip sha256 0851a8671b8e198374efd3fd59733acb31f4a1ae193ee2724a2294d09247aa25",
+ "added": [
+  "research/c1_audit/composite_validation_v1_1/validation/bundle_check.json",
+  "research/c1_audit/composite_validation_v1_1/validation/final_zip_vs_checked_manifest.json"
+ ],
+ "removed": [],
+ "changed": [
+  "research/c1_audit/composite_validation_v1_1/README.md",
+  "research/c1_audit/composite_validation_v1_1/review_closure.md"
+ ],
+ "rule": "code, inventory, fixtures, v1 package and outputs must be unchanged; only documentation/validation records may differ",
+ "only_docs_changed": true
+}

@@ -1,0 +1,18 @@
+{
+  "rna_guided_wsi_cv": {
+    "protocol_sha256": "f61c5308a7122ab3adef829c8f262d17fa4d240e369b4937591c42e9aca7a109",
+    "freeze_match": true
+  },
+  "rna_sparse_budget": {
+    "protocol_sha256": "5818156fac094508b6d3da8e62a4d4eb8c6e34adf3bb6b19d5a840e7e10fa635",
+    "freeze_match": true
+  },
+  "ext/ext_run.py": {
+    "sha256": "231424ee5458da7b6f21423124367ba61aad18acfc8f02dbd1f36ed3da020f0a",
+    "freeze_match": true
+  },
+  "v2/PILOT_PROTOCOL_v2.md": {
+    "sha256": "58ae8873c8c316a37e351ab0daab0c0d834f3f5dde2a65af4b6231dd05a058e4",
+    "freeze_match": true
+  }
+}

@@ -1,0 +1,5 @@
+# Core verification (no model fitting): checker v3 regression checks and the minimal synthetic example.
+# verify_saved_evidence.py, tools/*.py and independent/replay_independent.py use the standard library only.
+# Verified with Python 3.12 (3.12.3 locally; 3.12.16 in the package's own record).
+numpy==2.3.5
+scipy==1.17.0

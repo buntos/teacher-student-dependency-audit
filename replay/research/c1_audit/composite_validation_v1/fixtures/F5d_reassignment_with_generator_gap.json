@@ -1,0 +1,1153 @@
+{
+ "fixture": "F5d_reassignment_with_generator_gap",
+ "protocol": "CV1-PROTOCOL v1.0",
+ "graph": {
+  "sites": [
+   "S0",
+   "S0",
+   "S0",
+   "S1",
+   "S1",
+   "S1",
+   "S2",
+   "S2",
+   "S2",
+   "S3",
+   "S3",
+   "S3"
+  ],
+  "held_out": [
+   9,
+   10,
+   11
+  ],
+  "ops": [
+   {
+    "id": "outer_membership",
+    "cat": "membership",
+    "pooled": true,
+    "parents": [],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "U:features",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [],
+    "label": [],
+    "R": [],
+    "W": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "scope": "upstream",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "teacher_assignment",
+    "cat": "teacher_assignment",
+    "pooled": true,
+    "parents": [
+     "outer_membership"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b0:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_partial",
+     "boundary": null,
+     "why": "block-1 fit: training rows declared, completeness not established"
+    }
+   },
+   {
+    "id": "T:b1:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b1:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     3,
+     4,
+     5
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "teacher_assignment",
+     "U:features"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:pred",
+    "cat": "apply",
+    "pooled": false,
+    "parents": [
+     "T:b2:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b0:target",
+    "cat": "target_construct",
+    "pooled": false,
+    "parents": [
+     "T:b0:pred"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b1:target",
+    "cat": "target_construct",
+    "pooled": false,
+    "parents": [
+     "T:b1:pred"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     3,
+     4,
+     5
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:b2:target",
+    "cat": "target_construct",
+    "pooled": false,
+    "parents": [
+     "T:b2:pred"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "S:fit",
+    "cat": "model_fit",
+    "pooled": true,
+    "parents": [
+     "U:features",
+     "T:b0:target",
+     "T:b1:target",
+     "T:b2:target"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {
+     "U:features": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "S:pred",
+    "cat": "predict",
+    "pooled": false,
+    "parents": [
+     "S:fit",
+     "U:features"
+    ],
+    "label": [],
+    "R": [],
+    "W": [],
+    "receives": [
+     9,
+     10,
+     11
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "EVAL",
+    "cat": "evaluate",
+    "pooled": true,
+    "parents": [
+     "S:pred"
+    ],
+    "label": [
+     9,
+     10,
+     11
+    ],
+    "R": [],
+    "W": [],
+    "receives": [],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   },
+   {
+    "id": "T:B2w:permute",
+    "cat": "target_construct",
+    "pooled": true,
+    "parents": [
+     "T:b0:target",
+     "T:b1:target",
+     "T:b2:target"
+    ],
+    "label": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "R": [],
+    "W": [],
+    "receives": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "scope": "run",
+    "consumes": {},
+    "lineage": {
+     "state": "declared_complete",
+     "boundary": "BND-CV1-FIX",
+     "why": "synthetic fixture; all reads declared by construction"
+    }
+   }
+  ],
+  "targets": [
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 0,
+    "op": "T:b0:target",
+    "gen": [
+     "T:b0:fit"
+    ],
+    "source": 0,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 1,
+    "op": "T:b0:target",
+    "gen": [
+     "T:b0:fit"
+    ],
+    "source": 1,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 2,
+    "op": "T:b0:target",
+    "gen": [
+     "T:b0:fit"
+    ],
+    "source": 2,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 3,
+    "op": "T:b1:target",
+    "gen": [
+     "T:b1:fit"
+    ],
+    "source": 3,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 4,
+    "op": "T:b1:target",
+    "gen": [
+     "T:b1:fit"
+    ],
+    "source": 4,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 5,
+    "op": "T:b1:target",
+    "gen": [
+     "T:b1:fit"
+    ],
+    "source": 5,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 6,
+    "op": "T:b2:target",
+    "gen": [
+     "T:b2:fit"
+    ],
+    "source": 6,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 7,
+    "op": "T:b2:target",
+    "gen": [
+     "T:b2:fit"
+    ],
+    "source": 7,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2",
+    "key": 0,
+    "recipient": 8,
+    "op": "T:b2:target",
+    "gen": [
+     "T:b2:fit"
+    ],
+    "source": 8,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 0,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b0:fit"
+    ],
+    "source": 2,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 1,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b1:fit"
+    ],
+    "source": 3,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 2,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b0:fit"
+    ],
+    "source": 0,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 3,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b0:fit"
+    ],
+    "source": 1,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 4,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b2:fit"
+    ],
+    "source": 6,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 5,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b1:fit"
+    ],
+    "source": 5,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 6,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b1:fit"
+    ],
+    "source": 4,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 7,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b2:fit"
+    ],
+    "source": 8,
+    "generator_status": "identified"
+   },
+   {
+    "arm": "B2w",
+    "key": 0,
+    "recipient": 8,
+    "op": "T:B2w:permute",
+    "gen": [
+     "T:b2:fit"
+    ],
+    "source": 7,
+    "generator_status": "identified"
+   }
+  ]
+ },
+ "spec": {
+  "site": {
+   "0": "S0",
+   "1": "S0",
+   "2": "S0",
+   "3": "S1",
+   "4": "S1",
+   "5": "S1",
+   "6": "S2",
+   "7": "S2",
+   "8": "S2",
+   "9": "S3",
+   "10": "S3",
+   "11": "S3"
+  },
+  "held_out": [
+   9,
+   10,
+   11
+  ],
+  "categories": {
+   "T:B2w:permute": "target_construct",
+   "T:select": "select",
+   "T:b0:target": "target_construct",
+   "T:b1:target": "target_construct",
+   "T:b2:target": "target_construct",
+   "U:features": "apply",
+   "teacher_assignment": "teacher_assignment",
+   "T:b0:c0:pred": "apply",
+   "T:b0:c1:pred": "apply",
+   "T:b1:c0:pred": "apply",
+   "T:b1:c1:pred": "apply",
+   "T:b2:c0:pred": "apply",
+   "T:b2:c1:pred": "apply",
+   "T:b0:c0:fit": "model_fit",
+   "T:b0:c1:fit": "model_fit",
+   "T:b1:c0:fit": "model_fit",
+   "T:b1:c1:fit": "model_fit",
+   "T:b2:c0:fit": "model_fit",
+   "T:b2:c1:fit": "model_fit",
+   "T:b0:pred": "apply",
+   "T:b1:pred": "apply",
+   "T:b2:pred": "apply",
+   "T:b0:fit": "model_fit",
+   "T:b1:fit": "model_fit",
+   "T:b2:fit": "model_fit"
+  },
+  "donor_map": {
+   "0": 2,
+   "1": 3,
+   "2": 0,
+   "3": 1,
+   "4": 6,
+   "5": 5,
+   "6": 4,
+   "7": 8,
+   "8": 7
+  },
+  "fits": {
+   "T:b0:fit": {
+    "rows": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "complete": true
+   },
+   "T:b1:fit": {
+    "rows": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8
+    ],
+    "complete": false
+   },
+   "T:b2:fit": {
+    "rows": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true
+   }
+  },
+  "targets": [
+   {
+    "arm": "B2",
+    "recipient": 0,
+    "source": 0,
+    "generator": [
+     "T:b0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [],
+    "derivation": "block0 fit uses sites S1,S2 only: patient 0 and site S0 absent"
+   },
+   {
+    "arm": "B2",
+    "recipient": 1,
+    "source": 1,
+    "generator": [
+     "T:b0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [],
+    "derivation": "as 0"
+   },
+   {
+    "arm": "B2",
+    "recipient": 2,
+    "source": 2,
+    "generator": [
+     "T:b0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [],
+    "derivation": "as 0"
+   },
+   {
+    "arm": "B2",
+    "recipient": 3,
+    "source": 3,
+    "generator": [
+     "T:b1:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [
+     [
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "generator T:b1:fit partial; rows exclude patient/site -> unknown"
+   },
+   {
+    "arm": "B2",
+    "recipient": 4,
+    "source": 4,
+    "generator": [
+     "T:b1:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [
+     [
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "generator T:b1:fit partial; rows exclude patient/site -> unknown"
+   },
+   {
+    "arm": "B2",
+    "recipient": 5,
+    "source": 5,
+    "generator": [
+     "T:b1:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [
+     [
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "generator T:b1:fit partial; rows exclude patient/site -> unknown"
+   },
+   {
+    "arm": "B2",
+    "recipient": 6,
+    "source": 6,
+    "generator": [
+     "T:b2:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [],
+    "derivation": "block2 fit uses S0,S1: S2 absent"
+   },
+   {
+    "arm": "B2",
+    "recipient": 7,
+    "source": 7,
+    "generator": [
+     "T:b2:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [],
+    "derivation": "as 6"
+   },
+   {
+    "arm": "B2",
+    "recipient": 8,
+    "source": 8,
+    "generator": [
+     "T:b2:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [],
+    "gap_paths": [],
+    "derivation": "as 6"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 0,
+    "source": 2,
+    "generator": [
+     "T:b0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 2 in block0 -> rows {3..8}; 0 and S0 absent (within block)"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 1,
+    "source": 3,
+    "generator": [
+     "T:b1:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 3 in block1 -> rows {0,1,2,6,7,8}; recipient 1 PRESENT (across); generator T:b1:fit partial: established patient presence is RETAINED as violated"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 2,
+    "source": 0,
+    "generator": [
+     "T:b0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 0 in block0 -> rows {3..8}; absent (within)"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 3,
+    "source": 1,
+    "generator": [
+     "T:b0:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 1 in block0 -> rows {3..8}; recipient 3 PRESENT (across)"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 4,
+    "source": 6,
+    "generator": [
+     "T:b2:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 6 in block2 -> rows {0..5}; recipient 4 PRESENT (across)"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 5,
+    "source": 5,
+    "generator": [
+     "T:b1:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "self donor in block1 -> rows {0,1,2,6,7,8}; 5 and S1 absent; generator T:b1:fit partial and recipient absent -> unknown"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 6,
+    "source": 4,
+    "generator": [
+     "T:b1:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 4 in block1 -> rows {0,1,2,6,7,8}; recipient 6 PRESENT (across); generator T:b1:fit partial: established patient presence is RETAINED as violated"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 7,
+    "source": 8,
+    "generator": [
+     "T:b2:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 8 in block2 -> rows {0..5}; absent (within)"
+   },
+   {
+    "arm": "B2w",
+    "recipient": 8,
+    "source": 7,
+    "generator": [
+     "T:b2:fit"
+    ],
+    "generator_status": "identified",
+    "label_paths": [
+     [
+      "T:B2w:permute"
+     ]
+    ],
+    "gap_paths": [
+     [
+      "T:B2w:permute",
+      "T:b1:target",
+      "T:b1:pred",
+      "T:b1:fit"
+     ]
+    ],
+    "derivation": "donor 7 in block2 -> rows {0..5}; absent (within)"
+   }
+  ],
+  "label_ancestry_derivation": "B2w: permutation path violated in every view, and the permutation's parents reach the partial block-1 fit -> coverage gap; B2 block-1 recipients reach it -> unknown",
+  "outer": {
+   "run": {
+    "violating_ops": [],
+    "incomplete_ops": [
+     "T:b1:fit"
+    ]
+   },
+   "upstream": {
+    "violating_ops": [],
+    "incomplete_ops": []
+   },
+   "derivation": "no consumption of rows 9-11; in-run op T:b1:fit incomplete"
+  }
+ }
+}

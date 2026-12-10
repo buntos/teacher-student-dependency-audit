@@ -1,0 +1,3 @@
+# Optional: regenerate the method diagram with build_figure2.py (writes assets/fig2_views.png).
+# Version not pinned by the incoming package; any recent matplotlib is expected to work.
+matplotlib

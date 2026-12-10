@@ -1,0 +1,16 @@
+{
+ "spec": "CV1.1-SPEC v1.0",
+ "amendment": null,
+ "frozen_utc": "2026-12-07T15:39:39+00:00",
+ "files": {
+  "CV1_1_SPEC.md": "3f33a4ea496c39276cd3eceed1191a611d416edd110090423d0633e14c946e00",
+  "run_comparison_v1_1.py": "2e59c0c3091483c1905c332c77883ae975d660baa770960ada97fa6225392b23",
+  "tests/test_gates.py": "c679e81284f1368fbc7b5d4223b1801feee1fdacb637a36f43bd45002e6b7065",
+  "dependency_inventory.json": "2addcccaef98ff40d1635040c48137438417d3426df0215c8f499bc257b70cdb",
+  "tools/trace_dependencies.py": "9f8c2e1455d3bdd57cc76b2bb5346842b5eecb6b6f099cd16da981104de6c7b7",
+  "tools/build_inventory.py": "38f047d609515cc8c122d09cb0dbe5d38ea23fc735946d22fa21d56f8f54fb7f",
+  "tools/compare_with_v1.py": "3ecce7e86fb13f277e2c7d87c62f4f1f067f22a78cd864958b8cf0c3323d4799",
+  "tools/freeze_v1_1.py": "4e82fe981f63a4c6248442d3fc822a860bc01d6d34621e5ca90385863eb1f2a8",
+  "dependency_trace/dependency_trace.json": "16961115fc7c6d640ea093f0152d480dfc93b90b6d73608c125023abf257fd08"
+ }
+}

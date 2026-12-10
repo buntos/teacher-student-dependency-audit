@@ -1,0 +1,31 @@
+{
+ "version": "c1_fixed_prediction_selection_diagnostic_v1",
+ "repeat": 0,
+ "folds": [0, 1, 2, 3, 4],
+ "keys": [0, 1, 2, 9],
+ "arms": ["B2", "A6"],
+ "c_grid": "rgw_core.GRID_T (unchanged)",
+ "tie_rule": "first C whose AUROC exceeds the running best by > 1e-12 (historical)",
+ "sources": {
+  "fold0": {"T1": "research/c1_audit/teacher_only_pilot_v1/outputs", "T1_prefix": "units",
+            "V2": "research/c1_audit/teacher_only_pilot_v2/outputs", "V2_prefix": "units"},
+  "fold1to4": {"root": "research/c1_audit/teacher_only_v2_repeat0_ext/outputs", "prefix": "fold{f}/units"}
+ },
+ "tolerances": {"regeneration_atol": 1e-08},
+ "student_transform": {"soft_target": "sigmoid(float32(t)/T)", "temperatures": [2.0, 4.0], "supplementary": [1.0]},
+ "planned_units": {"fold_key_arm": 40, "block_units": 120},
+ "frozen_modules": [
+  "research/research_direction_discovery_v1/tp53_pilot/tp53_common.py",
+  "research/research_direction_discovery_v1/rna_guided_wsi/rgw_core.py"
+ ],
+ "inputs": [
+  "results/research_direction_discovery_v1/p_rep/p_rep_v2_mean.npz",
+  "results/multimodal_encoder_updates_v1/stage33/rna_counts_universe_trainval.npy",
+  "results/multimodal_encoder_updates_v1/stage33/rna_features_trainval_index.csv",
+  "results/multimodal_encoder_updates_v1/stage33/rna_gene_params.csv",
+  "results/wsi_patch_budget_v1/patient_splits.csv",
+  "results/research_direction_discovery_v1/endpoint_audit/raw/gdc/masked_maf_files.json",
+  "results/research_direction_discovery_v1/endpoint_audit/raw/gdc/ssm_occurrences_selected_genes.json",
+  "results/research_direction_discovery_v1/endpoint_audit/raw/gdc/cases_clinical.json"
+ ]
+}

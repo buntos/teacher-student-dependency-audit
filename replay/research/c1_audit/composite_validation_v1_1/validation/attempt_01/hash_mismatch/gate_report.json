@@ -1,0 +1,55 @@
+{
+ "spec": "CV1.1-SPEC v1.0",
+ "runner": "run_comparison_v1_1.py",
+ "utc_start": "2026-12-07T15:40:29Z",
+ "args": {
+  "skip_large": false,
+  "research_root_basename": "research"
+ },
+ "inventory_sha256": "2addcccaef98ff40d1635040c48137438417d3426df0215c8f499bc257b70cdb",
+ "replay_environment": {
+  "python": "3.12.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "threads": {
+   "OPENBLAS_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "packages": {
+   "numpy": "2.5.2",
+   "scipy": "1.18.0",
+   "scikit-learn": "1.9.0"
+  }
+ },
+ "original_v1_environment": {
+  "python": "3.12.3 (recorded by v1 results.json)",
+  "numpy": "2.5.2 (NOT recorded by v1; inferred)",
+  "scipy": "1.18.0 (NOT recorded by v1; inferred)",
+  "scikit-learn": "1.9.0 (NOT recorded by v1; inferred)",
+  "inference_basis": "same project .venv; dist-info directories dated 2026-08-19, before the v1 run on 2026-12-06; checker_v2/outputs/synthetic/synthetic_v2_results.json records numpy 2.5.2, scipy 1.18.0, sklearn 1.9.0"
+ },
+ "fault_injection": false,
+ "preflight": {
+  "files_checked": 37,
+  "files_ok": 36,
+  "missing_files": [],
+  "hash_mismatches": [
+   {
+    "file": "c1_audit/synthetic_checks_round3.py",
+    "expected": "885e9530a6b8e535f5593b5103b37bcf0da0d86b93bcfe74eaf207eb2c38c6e2",
+    "actual": "2f1bfca3193ed4bfa81d742d2295f9efeb95e8d55e9cd1399da434b1fe70fd1c"
+   }
+  ],
+  "missing_packages": [],
+  "package_versions": {
+   "numpy": "2.5.2",
+   "scipy": "1.18.0",
+   "scikit-learn": "1.9.0"
+  },
+  "version_warnings": []
+ },
+ "comparison_executed": false,
+ "verdict": "DEPENDENCY_HASH_MISMATCH",
+ "exit_code": 4,
+ "wall_s": 0.3
+}

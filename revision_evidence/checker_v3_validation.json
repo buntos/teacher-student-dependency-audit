@@ -1,0 +1,330 @@
+{
+  "checker_version": "c1_checker_v3 2026-12-09",
+  "scope": "metadata only; no training or medical rerun",
+  "checks": [
+    {
+      "name": "A row features_only",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A upstream features_only",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A row direct",
+      "actual": "violated",
+      "expected": "violated",
+      "pass": true
+    },
+    {
+      "name": "A upstream direct",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A row indirect",
+      "actual": "violated",
+      "expected": "violated",
+      "pass": true
+    },
+    {
+      "name": "A upstream indirect",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A row chain",
+      "actual": "violated",
+      "expected": "violated",
+      "pass": true
+    },
+    {
+      "name": "A upstream chain",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A row empty",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A upstream empty",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A row receive_train",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A upstream receive_train",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A explicit scope run/model_fit",
+      "actual": [
+        "violated",
+        "supported"
+      ],
+      "expected": [
+        "violated",
+        "supported"
+      ],
+      "pass": true
+    },
+    {
+      "name": "A source ID run/model_fit",
+      "actual": "source",
+      "expected": "source",
+      "pass": true
+    },
+    {
+      "name": "A explicit scope run/upstream_model_fit",
+      "actual": [
+        "violated",
+        "supported"
+      ],
+      "expected": [
+        "violated",
+        "supported"
+      ],
+      "pass": true
+    },
+    {
+      "name": "A source ID run/upstream_model_fit",
+      "actual": "source",
+      "expected": "source",
+      "pass": true
+    },
+    {
+      "name": "A explicit scope upstream/model_fit",
+      "actual": [
+        "supported",
+        "violated"
+      ],
+      "expected": [
+        "supported",
+        "violated"
+      ],
+      "pass": true
+    },
+    {
+      "name": "A source ID upstream/model_fit",
+      "actual": "source",
+      "expected": "source",
+      "pass": true
+    },
+    {
+      "name": "A explicit scope upstream/upstream_model_fit",
+      "actual": [
+        "supported",
+        "violated"
+      ],
+      "expected": [
+        "supported",
+        "violated"
+      ],
+      "pass": true
+    },
+    {
+      "name": "A source ID upstream/upstream_model_fit",
+      "actual": "source",
+      "expected": "source",
+      "pass": true
+    },
+    {
+      "name": "A membership exemption uses exact category",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A rejects invalid scope",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "A terminal evaluation allowed",
+      "actual": "supported",
+      "expected": "supported",
+      "pass": true
+    },
+    {
+      "name": "A evaluation downstream prohibited",
+      "actual": "violated",
+      "expected": "violated",
+      "pass": true
+    },
+    {
+      "name": "A tainted predictions counted once across sources",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "C own-label does not certify site exclusion",
+      "actual": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "expected": [
+        "supported",
+        "supported",
+        "supported"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C witness source ID",
+      "actual": "selection-with-own-label",
+      "expected": "selection-with-own-label",
+      "pass": true
+    },
+    {
+      "name": "C witness node sequence",
+      "actual": [
+        "selection-with-own-label",
+        "prediction"
+      ],
+      "expected": [
+        "selection-with-own-label",
+        "prediction"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C selection cut removes witness",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "name": "Saved Tier S cells replayed",
+      "actual": 945,
+      "expected": 945,
+      "pass": true
+    },
+    {
+      "name": "Saved Tier S mismatches",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "All witness paths validated",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ],
+  "all_passed": true,
+  "tierS": {
+    "fixtures": 11,
+    "targets": 135,
+    "cells": 945,
+    "unique_A_decisions": 22,
+    "A_cells": 270,
+    "B_C_cells": 675,
+    "mismatches": [],
+    "validated_witness_paths": 495
+  },
+  "group_boundary": {
+    "A": "supported",
+    "B": "supported",
+    "C": {
+      "broad": "supported",
+      "fixed_partitions": "supported",
+      "fixed_partitions_and_selection": "supported"
+    },
+    "whole_site_excluded_from_selection": false,
+    "expert_verdict_for_whole_site_guarantee": "unknown: outside the A/B/C profile"
+  },
+  "witness_example": {
+    "status": "violated",
+    "status_in_run": "violated",
+    "status_upstream": "supported",
+    "hits_run": [
+      "select"
+    ],
+    "hits_upstream": [],
+    "incomplete_run": [],
+    "incomplete_upstream": [],
+    "witnesses": [
+      {
+        "recipient": 0,
+        "target_op": "prediction",
+        "label_source_op": "selection-with-own-label",
+        "origin": "run",
+        "hit_category": "select",
+        "blocked_categories": [
+          "label_definition",
+          "membership",
+          "teacher_assignment"
+        ],
+        "nodes": [
+          {
+            "op": "selection-with-own-label",
+            "rel": false,
+            "scope": "run",
+            "cat": "select",
+            "pooled": true
+          },
+          {
+            "op": "prediction",
+            "rel": true,
+            "scope": "run",
+            "cat": "predict",
+            "pooled": false
+          }
+        ],
+        "edges": [
+          {
+            "parent": "selection-with-own-label",
+            "consumer": "prediction",
+            "rule": "pooled influence; no row filtering",
+            "rows": null
+          }
+        ]
+      }
+    ]
+  },
+  "cost": {
+    "boundary": "build 11 ledgers, validate references, A once per fixture, B and three C views per target; includes witness construction, excludes file I/O, imports, JSON export and assertion checks",
+    "fixtures": 11,
+    "targets": 135,
+    "nodes": 187,
+    "edges": 319,
+    "repetitions": 7,
+    "seconds": [
+      0.006113055000014356,
+      0.006000847999985126,
+      0.005970362000084606,
+      0.005934738999940237,
+      0.005985073999909218,
+      0.006230651000009857,
+      0.005951944000003095
+    ],
+    "median_seconds": 0.005985073999909218,
+    "python_tracemalloc_peak_bytes_separate_pass": 228163,
+    "memory_limit": "Python-traced allocations only; not total process RSS or a scalability result",
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": ""
+  }
+}

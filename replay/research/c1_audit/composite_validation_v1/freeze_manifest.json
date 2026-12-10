@@ -1,0 +1,23 @@
+{
+ "protocol": "CV1-PROTOCOL v1.0",
+ "frozen_utc": "2026-12-06T22:11:28+00:00",
+ "note": "frozen before any comparison result was computed",
+ "files": {
+  "PROTOCOL.md": "a87d141af56041bfdf123e01b72f98ec9f3797804761a7eaac7d532f2d9b9776",
+  "fixtures/F1_valid_grouped_oof.json": "e1e026f5cdba2be3832bf68231ff990dbdcf077700d9ec468a7cf11459383f88",
+  "fixtures/F2_site_only.json": "031e6e0b2514ef4bc74b2a24498766e6d6c7477043a163c8b1d20921b5d6b58f",
+  "fixtures/F3_cross_block_reassignment.json": "6fbd08215f8161fbd2b8f45d33e64768269a35bc39e8e066fc3c7a16cae9b5d9",
+  "fixtures/F4a_pooled_label_selection.json": "29ac4168e824643d02b377141460134ec69bdd20edb30bf9ece4417c9af1629b",
+  "fixtures/F4b_stratified_partition.json": "9ca452e7434eeef2444619a9863d4aa7496758648a721e6caa4ee92c0c8cc643",
+  "fixtures/F5a_missing_lineage_off_path.json": "dcc618167926267160b8748b265222388ff5b8c5b7f0f104dcf3c7a9269133ea",
+  "fixtures/F5b_missing_lineage_on_path.json": "5818874febd9ac36531957acfa1be1daf2fad972bd2f5a8f717fc159d7d69a1d",
+  "fixtures/F5c_generator_lineage_partial.json": "a06a6ef6a078fad4cb72a4e60340b0cd09700528d89f1965cb709643055d2ca7",
+  "fixtures/F5d_reassignment_with_generator_gap.json": "7839bf4a4f8000ad8a184881e450731ca6ef0d6c90a6f85860510e6e0c40fede",
+  "fixtures/F6_hard_label_no_generator.json": "22df234667012b2602c006ba49befd12e0fce4f710b61cc86f699b129b468827",
+  "fixtures/F7_terminal_pooled_fit.json": "29e63472aa97f7ff5f56c1a9aada8f7cd292f7321bd92965027e5205b6374184",
+  "fixtures/build_fixtures.py": "e554e532f114cf3eaa541e4703b16676ac8cff891e71df4ffd47471dce14771d",
+  "reference/oracle.py": "6f3718a51ff57299e120d9606ac3e7ccf5645c0bcb97891f54d8c701048fcf1c",
+  "run_comparison.py": "9d4229c4909ebb9c8d6105cee9347d894e5b0317824e65a6c987e5ba522413fc",
+  "variants.py": "712a689d56cc4c160856723fccda6cbcb2e6f4a0cac060bc0614c6926a05b85a"
+ }
+}

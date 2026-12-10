@@ -1,0 +1,203 @@
+{
+ "spec": "CV1.1-SPEC v1.0",
+ "runner": "run_comparison_v1_1.py",
+ "utc_start": "2026-12-07T15:39:42Z",
+ "args": {
+  "skip_large": false,
+  "research_root_basename": "research"
+ },
+ "inventory_sha256": "2addcccaef98ff40d1635040c48137438417d3426df0215c8f499bc257b70cdb",
+ "replay_environment": {
+  "python": "3.12.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "threads": {
+   "OPENBLAS_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "packages": {
+   "numpy": "2.5.2",
+   "scipy": "1.18.0",
+   "scikit-learn": "1.9.0"
+  }
+ },
+ "original_v1_environment": {
+  "python": "3.12.3 (recorded by v1 results.json)",
+  "numpy": "2.5.2 (NOT recorded by v1; inferred)",
+  "scipy": "1.18.0 (NOT recorded by v1; inferred)",
+  "scikit-learn": "1.9.0 (NOT recorded by v1; inferred)",
+  "inference_basis": "same project .venv; dist-info directories dated 2026-08-19, before the v1 run on 2026-12-06; checker_v2/outputs/synthetic/synthetic_v2_results.json records numpy 2.5.2, scipy 1.18.0, sklearn 1.9.0"
+ },
+ "fault_injection": false,
+ "preflight": {
+  "files_checked": 37,
+  "files_ok": 37,
+  "missing_files": [],
+  "hash_mismatches": [],
+  "missing_packages": [],
+  "package_versions": {
+   "numpy": "2.5.2",
+   "scipy": "1.18.0",
+   "scikit-learn": "1.9.0"
+  },
+  "version_warnings": []
+ },
+ "comparison_executed": true,
+ "criteria": {
+  "CV1_full_correct_tierS": {
+   "status": "pass",
+   "detail": true
+  },
+  "CV2_variants_match_predictions_tierS": {
+   "status": "pass",
+   "detail": true
+  },
+  "CV3_no_unpredicted_differences": {
+   "status": "pass",
+   "detail": true
+  },
+  "CV4_site_isolation": {
+   "status": "pass",
+   "detail": true
+  },
+  "CV1_full_correct_tierL_B": {
+   "status": "pass",
+   "detail": true
+  },
+  "CV2_variants_match_predictions_tierL_B": {
+   "status": "pass",
+   "detail": true
+  },
+  "tierL_consistency_all_equal": {
+   "status": "pass",
+   "detail": true
+  },
+  "frozen_C1_files_unchanged": {
+   "status": "pass",
+   "detail": true
+  },
+  "coverage_tierS_fixtures_and_targets": {
+   "status": "pass",
+   "detail": {
+    "required": {
+     "F1_valid_grouped_oof": 9,
+     "F2_site_only": 9,
+     "F3_cross_block_reassignment": 18,
+     "F4a_pooled_label_selection": 9,
+     "F4b_stratified_partition": 9,
+     "F5a_missing_lineage_off_path": 9,
+     "F5b_missing_lineage_on_path": 9,
+     "F5c_generator_lineage_partial": 9,
+     "F5d_reassignment_with_generator_gap": 18,
+     "F6_hard_label_no_generator": 27,
+     "F7_terminal_pooled_fit": 9
+    },
+    "observed": {
+     "F1_valid_grouped_oof": 9,
+     "F2_site_only": 9,
+     "F3_cross_block_reassignment": 18,
+     "F4a_pooled_label_selection": 9,
+     "F4b_stratified_partition": 9,
+     "F5a_missing_lineage_off_path": 9,
+     "F5b_missing_lineage_on_path": 9,
+     "F5c_generator_lineage_partial": 9,
+     "F5d_reassignment_with_generator_gap": 18,
+     "F6_hard_label_no_generator": 27,
+     "F7_terminal_pooled_fit": 9
+    },
+    "total_required": 135,
+    "total_observed": 135
+   }
+  },
+  "coverage_tierS_cells": {
+   "status": "pass",
+   "detail": {
+    "csv_rows_required": 6615,
+    "csv_rows_observed": 6615,
+    "full_cells_required": 945,
+    "full_cells_observed": 945
+   }
+  },
+  "coverage_tierL_B_records": {
+   "status": "pass",
+   "detail": {
+    "required_total": 10908,
+    "observed_total": 10908,
+    "observed": {
+     "round2:strict": {
+      "B2": 606
+     },
+     "round2:recipient_label_selection": {
+      "B2": 606
+     },
+     "round2:outer_contamination": {
+      "B2": 606
+     },
+     "round2:v2_analogue": {
+      "A4": 606,
+      "A6": 606,
+      "B2": 606,
+      "B2w": 606
+     },
+     "round3:v2_analogue": {
+      "A4": 606,
+      "A6": 606,
+      "B2": 606,
+      "B2w": 606
+     },
+     "round3:pooled_within_block": {
+      "A4": 606,
+      "A6": 606,
+      "B2": 606,
+      "B2w": 606
+     },
+     "round3:nested_within_block": {
+      "A6": 606,
+      "B2": 606,
+      "B2w": 606
+     }
+    }
+   }
+  },
+  "coverage_tierL_consistency_items": {
+   "status": "pass",
+   "detail": {
+    "required": {
+     "A": 7,
+     "B": 18,
+     "C": 42
+    },
+    "observed": {
+     "A": 7,
+     "B": 18,
+     "C": 42
+    },
+    "total_observed": 67
+   }
+  },
+  "dependencies_unchanged_during_run": {
+   "status": "pass",
+   "detail": []
+  },
+  "imports_resolved_from_inventory": {
+   "status": "pass",
+   "detail": {
+    "not_in_inventory": [],
+    "loaded_outside_root": []
+   }
+  }
+ },
+ "failed": [],
+ "skipped": [],
+ "output_sha256": {
+  "expected_tierL.json": "10908395f23d9aa219d0e96e9484a40b35251853664d2258f66d53610f2e8e00",
+  "expected_tierS.json": "ce4a55ad9f98f62092feedf48fb178ea31532d5303395df947ff1d1324dd7d55",
+  "per_instance_tierS.csv": "71dc6c37b825d3b6d6a93358eb7399351f28c3054d25c6b9a836d0b87f8c027c",
+  "results.json": "da2c1a37e11d45febfb6475cd0a623dfc5d2ac1a317154767c8c3b5227be2eea",
+  "tierL_B_per_instance.csv": "ae15726e3a2c0a2c23a535d8fceca91ee78d236cde38ef946d81be0c5159247c",
+  "tierL_export.json": "5333d9dbd0b3409619076d8e400653b2eb2b2a13c355aa302fa0bf663aa6b2ef"
+ },
+ "verdict": "PASS",
+ "exit_code": 0,
+ "wall_s": 11.1
+}

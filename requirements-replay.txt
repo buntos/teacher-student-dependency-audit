@@ -1,0 +1,6 @@
+# Optional: historical CV1.1 replay and gate tests under replay/research/c1_audit/composite_validation_v1_1/.
+# These replay EXISTING small synthetic teacher and student fits (scikit-learn LogisticRegression).
+# They never load medical data. Byte-identical outputs were observed with these versions.
+# The original run's versions were not recorded; they are inferred in that folder's requirements_replay.txt.
+-r requirements.txt
+scikit-learn==1.8.0

@@ -1,0 +1,4183 @@
+{
+ "tierS": {
+  "F1_valid_grouped_oof": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [
+    {
+     "inst": [
+      "B2",
+      0
+     ],
+     "prop": "recipient_fit_exclusion",
+     "observed": "supported",
+     "truth": "violated",
+     "derivation": "block0 fit uses sites S1,S2 only: patient 0 and site S0 absent"
+    }
+   ],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "missed_violation": 1,
+      "match": 8
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "missed_violation": 1,
+      "match": 8
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "missed_violation": 1,
+      "match": 8
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "missed_violation": 1,
+      "match": 8
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "missed_violation": 1,
+      "match": 8
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "missed_violation": 1,
+      "match": 8
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "supported"
+   }
+  },
+  "F2_site_only": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ]
+    ],
+    "('supported', 'supported', 'supported', 'violated', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "supported"
+   }
+  },
+  "F3_cross_block_reassignment": {
+   "n_instances": 18,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 18
+     },
+     "outer_isolation_upstream": {
+      "match": 18
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 18
+     },
+     "site_exclusion": {
+      "not_implemented": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 14,
+      "missed_violation": 4
+     },
+     "site_exclusion": {
+      "not_implemented": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 18
+     },
+     "site_exclusion": {
+      "not_implemented": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 18
+     },
+     "site_exclusion": {
+      "match": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 18
+     },
+     "site_exclusion": {
+      "match": 18
+     },
+     "label_ancestry:broad": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 18
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 18
+     },
+     "outer_isolation_upstream": {
+      "match": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 18
+     },
+     "site_exclusion": {
+      "match": 18
+     },
+     "label_ancestry:broad": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 18
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 18
+     },
+     "outer_isolation_upstream": {
+      "match": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 18
+     },
+     "site_exclusion": {
+      "match": 18
+     },
+     "label_ancestry:broad": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 18
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ],
+    "('supported', 'supported', 'supported', 'supported', 'violated', 'violated', 'violated')": [
+     [
+      "B2w",
+      0
+     ],
+     [
+      "B2w",
+      2
+     ],
+     [
+      "B2w",
+      5
+     ],
+     [
+      "B2w",
+      7
+     ],
+     [
+      "B2w",
+      8
+     ]
+    ],
+    "('supported', 'supported', 'violated', 'violated', 'violated', 'violated', 'violated')": [
+     [
+      "B2w",
+      1
+     ],
+     [
+      "B2w",
+      3
+     ],
+     [
+      "B2w",
+      4
+     ],
+     [
+      "B2w",
+      6
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "supported"
+   }
+  },
+  "F4a_pooled_label_selection": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'supported', 'supported', 'supported', 'violated', 'violated', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "supported"
+   }
+  },
+  "F4b_stratified_partition": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'supported', 'supported', 'supported', 'violated', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "supported"
+   }
+  },
+  "F5a_missing_lineage_off_path": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "false_supported_incomplete": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "false_supported_incomplete": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "false_supported_incomplete": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "false_supported_incomplete": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'unknown', 'supported', 'supported', 'violated', 'violated', 'unknown')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "unknown"
+   }
+  },
+  "F5b_missing_lineage_on_path": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "false_supported_incomplete": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "false_supported_incomplete": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('unknown', 'supported', 'supported', 'supported', 'violated', 'violated', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "unknown",
+    "upstream": "supported"
+   }
+  },
+  "F5c_generator_lineage_partial": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "false_supported_incomplete": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "site_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "site_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:broad": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:fixed_partitions": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "false_supported_incomplete": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "site_exclusion": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:broad": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:fixed_partitions": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "false_supported_incomplete": 3,
+      "match": 6
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('unknown', 'supported', 'unknown', 'unknown', 'unknown', 'unknown', 'unknown')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ]
+    ],
+    "('unknown', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "unknown",
+    "upstream": "supported"
+   }
+  },
+  "F5d_reassignment_with_generator_gap": {
+   "n_instances": 18,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "false_supported_incomplete": 18
+     },
+     "outer_isolation_upstream": {
+      "match": 18
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 18
+     },
+     "site_exclusion": {
+      "not_implemented": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 10,
+      "false_supported_incomplete": 4,
+      "missed_violation": 4
+     },
+     "site_exclusion": {
+      "not_implemented": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "site_exclusion": {
+      "not_implemented": 18
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "site_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 18
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 18
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "site_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "label_ancestry:broad": {
+      "match": 15,
+      "false_supported_incomplete": 3
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 15,
+      "false_supported_incomplete": 3
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 15,
+      "false_supported_incomplete": 3
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "false_supported_incomplete": 18
+     },
+     "outer_isolation_upstream": {
+      "match": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "site_exclusion": {
+      "match": 14,
+      "false_supported_incomplete": 4
+     },
+     "label_ancestry:broad": {
+      "match": 15,
+      "false_supported_incomplete": 3
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 15,
+      "false_supported_incomplete": 3
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 15,
+      "false_supported_incomplete": 3
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 18
+     },
+     "outer_isolation_upstream": {
+      "match": 18
+     },
+     "recipient_fit_exclusion": {
+      "match": 18
+     },
+     "site_exclusion": {
+      "match": 18
+     },
+     "label_ancestry:broad": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 18
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 18
+     }
+    }
+   },
+   "full_profiles": {
+    "('unknown', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ],
+    "('unknown', 'supported', 'unknown', 'unknown', 'unknown', 'unknown', 'unknown')": [
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ]
+    ],
+    "('unknown', 'supported', 'supported', 'supported', 'violated', 'violated', 'violated')": [
+     [
+      "B2w",
+      0
+     ],
+     [
+      "B2w",
+      2
+     ],
+     [
+      "B2w",
+      7
+     ],
+     [
+      "B2w",
+      8
+     ]
+    ],
+    "('unknown', 'supported', 'violated', 'violated', 'violated', 'violated', 'violated')": [
+     [
+      "B2w",
+      1
+     ],
+     [
+      "B2w",
+      3
+     ],
+     [
+      "B2w",
+      4
+     ],
+     [
+      "B2w",
+      6
+     ]
+    ],
+    "('unknown', 'supported', 'unknown', 'unknown', 'violated', 'violated', 'violated')": [
+     [
+      "B2w",
+      5
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "unknown",
+    "upstream": "supported"
+   }
+  },
+  "F6_hard_label_no_generator": {
+   "n_instances": 27,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 27
+     },
+     "outer_isolation_upstream": {
+      "match": 27
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 27
+     },
+     "site_exclusion": {
+      "not_implemented": 27
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 27
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 27
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 27
+     },
+     "recipient_fit_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 27
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 27
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 27
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 27
+     },
+     "recipient_fit_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 27
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 27
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 27
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 27
+     },
+     "recipient_fit_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "site_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 27
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 27
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 27
+     },
+     "recipient_fit_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "site_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 27
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 27
+     },
+     "outer_isolation_upstream": {
+      "match": 27
+     },
+     "recipient_fit_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "site_exclusion": {
+      "lost_not_applicable": 9,
+      "false_supported_incomplete": 9,
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 27
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 27
+     },
+     "outer_isolation_upstream": {
+      "match": 27
+     },
+     "recipient_fit_exclusion": {
+      "match": 27
+     },
+     "site_exclusion": {
+      "match": 27
+     },
+     "label_ancestry:broad": {
+      "match": 27
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 27
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 27
+     }
+    }
+   },
+   "full_profiles": {
+    "('supported', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ],
+    "('supported', 'supported', 'not_applicable', 'not_applicable', 'violated', 'violated', 'violated')": [
+     [
+      "A4",
+      0
+     ],
+     [
+      "A4",
+      1
+     ],
+     [
+      "A4",
+      2
+     ],
+     [
+      "A4",
+      3
+     ],
+     [
+      "A4",
+      4
+     ],
+     [
+      "A4",
+      5
+     ],
+     [
+      "A4",
+      6
+     ],
+     [
+      "A4",
+      7
+     ],
+     [
+      "A4",
+      8
+     ]
+    ],
+    "('supported', 'supported', 'unknown', 'unknown', 'violated', 'violated', 'violated')": [
+     [
+      "A4u",
+      0
+     ],
+     [
+      "A4u",
+      1
+     ],
+     [
+      "A4u",
+      2
+     ],
+     [
+      "A4u",
+      3
+     ],
+     [
+      "A4u",
+      4
+     ],
+     [
+      "A4u",
+      5
+     ],
+     [
+      "A4u",
+      6
+     ],
+     [
+      "A4u",
+      7
+     ],
+     [
+      "A4u",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "supported",
+    "upstream": "supported"
+   }
+  },
+  "F7_terminal_pooled_fit": {
+   "n_instances": 9,
+   "instance_set_mismatch": [],
+   "full_vs_truth_mismatches": [],
+   "full_extra_field_mismatches": [],
+   "variant_vs_prediction_mismatches": [],
+   "cv3_unpredicted_differences": [],
+   "tallies": {
+    "V0": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "not_implemented": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V1": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V2": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "not_implemented": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V3": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "not_implemented": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "not_implemented": 9
+     }
+    },
+    "V4": {
+     "outer_isolation_run": {
+      "not_implemented": 9
+     },
+     "outer_isolation_upstream": {
+      "not_implemented": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "V5": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    },
+    "Full": {
+     "outer_isolation_run": {
+      "match": 9
+     },
+     "outer_isolation_upstream": {
+      "match": 9
+     },
+     "recipient_fit_exclusion": {
+      "match": 9
+     },
+     "site_exclusion": {
+      "match": 9
+     },
+     "label_ancestry:broad": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions": {
+      "match": 9
+     },
+     "label_ancestry:fixed_partitions_and_selection": {
+      "match": 9
+     }
+    }
+   },
+   "full_profiles": {
+    "('violated', 'supported', 'supported', 'supported', 'supported', 'supported', 'supported')": [
+     [
+      "B2",
+      0
+     ],
+     [
+      "B2",
+      1
+     ],
+     [
+      "B2",
+      2
+     ],
+     [
+      "B2",
+      3
+     ],
+     [
+      "B2",
+      4
+     ],
+     [
+      "B2",
+      5
+     ],
+     [
+      "B2",
+      6
+     ],
+     [
+      "B2",
+      7
+     ],
+     [
+      "B2",
+      8
+     ]
+    ]
+   },
+   "outer_full": {
+    "run": "violated",
+    "upstream": "supported"
+   }
+  }
+ },
+ "tierL_B": {
+  "round2:strict": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  },
+  "round2:recipient_label_selection": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  },
+  "round2:outer_contamination": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  },
+  "round2:v2_analogue": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "A4": {
+     "n": 606,
+     "truth_patient": {
+      "not_applicable": 606
+     },
+     "truth_site": {
+      "not_applicable": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 0,
+     "V2_match_truth": 0,
+     "V3_site_match_truth": 0,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "A6": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2w": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 207,
+      "violated": 399
+     },
+     "truth_site": {
+      "supported": 207,
+      "violated": 399
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 207,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  },
+  "round3:v2_analogue": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "A4": {
+     "n": 606,
+     "truth_patient": {
+      "not_applicable": 606
+     },
+     "truth_site": {
+      "not_applicable": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 0,
+     "V2_match_truth": 0,
+     "V3_site_match_truth": 0,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "A6": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2w": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 207,
+      "violated": 399
+     },
+     "truth_site": {
+      "supported": 207,
+      "violated": 399
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 207,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  },
+  "round3:pooled_within_block": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "A4": {
+     "n": 606,
+     "truth_patient": {
+      "not_applicable": 606
+     },
+     "truth_site": {
+      "not_applicable": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 0,
+     "V2_match_truth": 0,
+     "V3_site_match_truth": 0,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "A6": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2w": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  },
+  "round3:nested_within_block": {
+   "instance_set_equal": true,
+   "by_arm": {
+    "A6": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    },
+    "B2w": {
+     "n": 606,
+     "truth_patient": {
+      "supported": 606
+     },
+     "truth_site": {
+      "supported": 606
+     },
+     "Full_patient_match": 606,
+     "Full_site_match": 606,
+     "V1_match_truth": 606,
+     "V2_match_truth": 606,
+     "V3_site_match_truth": 606,
+     "V1_match_pred": 606,
+     "V2_match_pred": 606,
+     "V3_match_pred": 606,
+     "donor_equals_source": 606,
+     "site_violation_without_patient_violation": 0
+    }
+   },
+   "mismatch_examples": [],
+   "full_matches_all": true,
+   "variants_match_predictions_all": true
+  }
+ },
+ "tierL_consistency": {
+  "round2:strict": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": [
+      "supported",
+      "supported"
+     ],
+     "saved": [
+      "supported",
+      "supported"
+     ],
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:broad": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    }
+   },
+   "all_equal": true
+  },
+  "round2:recipient_label_selection": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": [
+      "supported",
+      "supported"
+     ],
+     "saved": [
+      "supported",
+      "supported"
+     ],
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:broad": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    }
+   },
+   "all_equal": true
+  },
+  "round2:outer_contamination": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": [
+      "violated",
+      "supported"
+     ],
+     "saved": [
+      "violated",
+      "supported"
+     ],
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:broad": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    }
+   },
+   "all_equal": true
+  },
+  "round2:v2_analogue": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": [
+      "supported",
+      "supported"
+     ],
+     "saved": [
+      "supported",
+      "supported"
+     ],
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "equal": true
+    },
+    "B:A6": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0,
+      0
+     ],
+     "equal": true
+    },
+    "B:B2w": {
+     "fresh": [
+      {
+       "supported": 207,
+       "violated": 399,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      399,
+      399
+     ],
+     "saved": [
+      {
+       "supported": 207,
+       "violated": 399,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      399,
+      399
+     ],
+     "equal": true
+    },
+    "B:A4": {
+     "fresh": [
+      {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      0,
+      0
+     ],
+     "saved": [
+      {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      0,
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:broad": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A6:broad": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A6:fixed_partitions": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A6:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2w:broad": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2w:fixed_partitions": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2w:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A4:broad": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A4:fixed_partitions": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A4:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    }
+   },
+   "all_equal": true
+  },
+  "round3:v2_analogue": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": "supported",
+     "saved": "supported",
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:A6": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:B2w": {
+     "fresh": [
+      {
+       "supported": 207,
+       "violated": 399,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      399
+     ],
+     "saved": [
+      {
+       "supported": 207,
+       "violated": 399,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      399
+     ],
+     "equal": true
+    },
+    "B:A4": {
+     "fresh": [
+      {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A6:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2w:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A4:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    },
+    "C:B2w:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    },
+    "C:A6:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    },
+    "C:A4:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    }
+   },
+   "all_equal": true
+  },
+  "round3:pooled_within_block": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": "supported",
+     "saved": "supported",
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:A6": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:A4": {
+     "fresh": [
+      {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:B2w": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A6:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A4:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2w:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    },
+    "C:B2w:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    },
+    "C:A6:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    }
+   },
+   "all_equal": true
+  },
+  "round3:nested_within_block": {
+   "label": "CONSISTENCY with saved checker-v2 outputs (not an independent expectation)",
+   "items": {
+    "A": {
+     "fresh": "supported",
+     "saved": "supported",
+     "equal": true
+    },
+    "B:B2": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:A6": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "B:B2w": {
+     "fresh": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "saved": [
+      {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      0
+     ],
+     "equal": true
+    },
+    "C:B2:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:A6:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2w:fixed_partitions_and_selection": {
+     "fresh": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "saved": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "equal": true
+    },
+    "C:B2:broad:aggregate": {
+     "fresh": "supported",
+     "saved": "supported",
+     "equal": true
+    },
+    "C:A6:broad:aggregate": {
+     "fresh": "supported",
+     "saved": "supported",
+     "equal": true
+    },
+    "C:B2w:broad:aggregate": {
+     "fresh": "violated",
+     "saved": "violated",
+     "equal": true
+    }
+   },
+   "all_equal": true
+  }
+ },
+ "cv4": {
+  "V2_recipient_supported_all9": true,
+  "V3_site_violated_3to8": true,
+  "V3_site_supported_0to2": true,
+  "Full_site_violated_3to8": true,
+  "Full_site_supported_0to2": true,
+  "Full_patient_supported_all9": true,
+  "holds": true
+ },
+ "summary": {
+  "CV1_full_correct_tierS": false,
+  "CV1_full_correct_tierL_B": true,
+  "CV2_variants_match_predictions_tierS": true,
+  "CV2_variants_match_predictions_tierL_B": true,
+  "CV3_no_unpredicted_differences": true,
+  "CV4_site_isolation": true,
+  "tierL_consistency_all_equal": true,
+  "frozen_C1_files_unchanged": true
+ },
+ "log": {
+  "protocol": "CV1-PROTOCOL v1.0",
+  "freeze_manifest_utc": "2026-12-06T22:11:28+00:00",
+  "stages": [
+   {
+    "stage": 1,
+    "expected_tierS_sha256": "9984fdfcf77ef4b735671954d4ceccb3bf08beda72c83d31960a55327f0c1b1e",
+    "t": 0.0
+   },
+   {
+    "stage": 2,
+    "tierL_export_sha256": "5333d9dbd0b3409619076d8e400653b2eb2b2a13c355aa302fa0bf663aa6b2ef",
+    "expected_tierL_sha256": "10908395f23d9aa219d0e96e9484a40b35251853664d2258f66d53610f2e8e00",
+    "t": 8.6
+   }
+  ]
+ },
+ "frozen_c1_sha256": {
+  "checker_v2/c1_checker_v2.py": "a4b96a8fa38b649820d96bbe91f415c73031bc814373b007c5eb0f087030369b",
+  "checker_v2/lineage_v2.py": "4ee04a16c5d0ac7b5d18c61a5321efa34cafb4888efdb591d3c8c1267f1bd1ac",
+  "checker_v2/run_synthetic_v2.py": "5dd34ba14d62354a20d55eb5c6892b8afe9923063a7dee862e97c5bd0fed6999",
+  "checker_v2/review_regression_tests.py": "ee4124e0607bb4623ade4f9493af6d2b7a52dd32036ff8938890591031ec94e7",
+  "checker_v2/outputs/synthetic/synthetic_v2_results.json": "8723af5d6f9cc15cf7b935fea894d8c2b753698e9f1ac2eee8b87d1f3b6cdfd4",
+  "checker_v2/outputs/review_regression_tests.json": "26413c12a0bfcd7a1a9a0644564739c2e6bc93c02b5a24a88c7ffdc8c5a5d0ad",
+  "synthetic_dependency_checks.py": "f430da17ae29b76982f384cc97687839e92fad789e6fbf052ccfd499daa2a0b3",
+  "synthetic_checks_round3.py": "885e9530a6b8e535f5593b5103b37bcf0da0d86b93bcfe74eaf207eb2c38c6e2",
+  "c1_lineage.py": "9784ae957e446c3f1a3572e8dbb5b0cec2340a809e4824c8d4cbc0aab47bcd04"
+ },
+ "variant_fields": {
+  "V0": {
+   "uses": [
+    "op.cat",
+    "op.pooled",
+    "op.scope",
+    "op.reads",
+    "op.parents",
+    "op.consumes",
+    "op.receives",
+    "held_out"
+   ],
+   "ignores": [
+    "targets",
+    "generator",
+    "site_map",
+    "lineage",
+    "generator_status"
+   ]
+  },
+  "V1": {
+   "uses": [
+    "target.source",
+    "target.generator",
+    "op.reads",
+    "op.parents",
+    "op.consumes",
+    "op.receives"
+   ],
+   "ignores": [
+    "target.recipient",
+    "site_map",
+    "lineage",
+    "generator_status",
+    "held_out"
+   ]
+  },
+  "V2": {
+   "uses": [
+    "target.recipient",
+    "target.generator",
+    "op.reads",
+    "op.parents",
+    "op.consumes",
+    "op.receives"
+   ],
+   "ignores": [
+    "target.source",
+    "site_map",
+    "lineage",
+    "generator_status",
+    "held_out"
+   ]
+  },
+  "V3": {
+   "uses": [
+    "target.recipient",
+    "target.generator",
+    "op.reads",
+    "op.parents",
+    "op.consumes",
+    "op.receives",
+    "site_map"
+   ],
+   "ignores": [
+    "target.source",
+    "lineage",
+    "generator_status",
+    "held_out"
+   ]
+  },
+  "V4": {
+   "uses": [
+    "V3 fields",
+    "op.reads.label (all ops)",
+    "op.cat",
+    "target.op"
+   ],
+   "ignores": [
+    "target.source",
+    "lineage",
+    "generator_status",
+    "held_out"
+   ]
+  },
+  "V5": {
+   "uses": [
+    "V4 fields",
+    "op.scope",
+    "held_out"
+   ],
+   "ignores": [
+    "target.source",
+    "lineage",
+    "generator_status"
+   ]
+  },
+  "Full": {
+   "uses": [
+    "all fields"
+   ],
+   "ignores": [
+    "target.source (not used by C1 checks)"
+   ]
+  }
+ },
+ "environment": {
+  "python": "3.12.3",
+  "checker": "c1_checker_v2 2026-12-06"
+ },
+ "wall_s": 11.0
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or these materials, please cite them using the metadata below.
+  No DOI has been assigned. The accompanying manuscript is unpublished.
+type: software
+title: "Dependency Auditing in Teacher–Student Learning"
+abstract: >-
+  Code, synthetic fixtures, expected results and saved aggregate evidence for a post hoc audit of
+  information dependencies in teacher–student (distillation) pipelines in which one model's predictions
+  become another model's training targets. Research software; not production-ready.
+authors:
+  - family-names: Buntovskyi
+    given-names: "V. S."
+    affiliation: "Kharkiv National University of Radio Electronics"
+    orcid: "https://orcid.org/0009-0003-7262-5763"
+version: 0.1.0
+date-released: "2026-12-10"
+repository-code: "https://github.com/buntos/teacher-student-dependency-audit"
+keywords:
+  - data provenance
+  - knowledge distillation
+  - information leakage
+  - cross-fitting
+  - reproducibility

@@ -1,0 +1,10 @@
+repeat,fold,status,attributed_operation,evidence_limit
+0,3,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+1,1,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+1,4,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+2,2,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+2,4,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+3,3,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+3,4,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+4,1,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result
+4,3,violated,U:qc_threshold_choice,QC decision role inferred from timestamps; conditional graph result

@@ -1,0 +1,2 @@
+# Evidence files are hash-verified: never convert line endings on checkout.
+* -text

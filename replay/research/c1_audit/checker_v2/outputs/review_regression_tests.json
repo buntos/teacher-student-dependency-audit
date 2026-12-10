@@ -1,0 +1,280 @@
+{
+ "reproduction_v1": {
+  "R1_terminal_fit": {
+   "v1_pass_within_run": true,
+   "fit_propagated_data": {
+    "model_fit": [
+     0,
+     1
+    ]
+   },
+   "reproduced": true
+  },
+  "R1_with_downstream": {
+   "v1_pass_within_run": false
+  },
+  "R1_legit_prediction": {
+   "v1_pass_within_run": true
+  },
+  "R1_isolation_equivalent": {
+   "v1_check_isolation_pass_run_origin": true,
+   "reproduced": true
+  },
+  "R2_missing_lineage": {
+   "v1_A": true,
+   "v1_B": true,
+   "v1_C": true,
+   "reproduced": true
+  },
+  "R3_no_generator": {
+   "v1_B_pass": true,
+   "v1_n_without_fitted_generator": 1,
+   "reproduced": true
+  },
+  "R4_original_entry_point": {
+   "bundle": "c1_review_bundle.zip",
+   "freeze_file_in_bundle": false,
+   "returncode": 1,
+   "stderr_last_line": [
+    "FileNotFoundError: [Errno 2] No such file or directory: '<tmpdir>\\\\research_direction_discovery_v1\\\\rna_guided_wsi\\\\protocol_freeze.json'"
+   ],
+   "reproduced": true
+  }
+ },
+ "tests_v2": {
+  "R1_terminal_fit_flagged": {
+   "observed": [
+    "violated",
+    1,
+    1
+   ],
+   "expected": [
+    "violated",
+    1,
+    1
+   ],
+   "pass": true,
+   "note": "review counterexample: pooled fit consumes held-out row 1 through a per-row parent"
+  },
+  "R1_with_downstream_prediction": {
+   "observed": [
+    "violated",
+    1,
+    1
+   ],
+   "expected": [
+    "violated",
+    1,
+    1
+   ],
+   "pass": true,
+   "note": "flagged at the fit (direct) and at the prediction (inherited)"
+  },
+  "R1_legitimate_heldout_prediction": {
+   "observed": "supported",
+   "expected": "supported",
+   "pass": true,
+   "note": "per-patient prediction on held-out features is allowed"
+  },
+  "R1_parent_rows_excluded_by_consumes": {
+   "observed": "supported",
+   "expected": "supported",
+   "pass": true,
+   "note": "parent contains held-out row 1 but the fit consumes only rows 0 and 2"
+  },
+  "R1_parent_rows_unrestricted": {
+   "observed": "violated",
+   "expected": "violated",
+   "pass": true,
+   "note": "no consumes restriction: the pooled fit consumes all parent rows (v1 declared semantics)"
+  },
+  "R1_partition_construction_exempt": {
+   "observed": "supported",
+   "expected": "supported",
+   "pass": true,
+   "note": "membership reads held-out labels by design"
+  },
+  "R1_upstream_vs_run_origin": {
+   "observed": [
+    "supported",
+    "violated"
+   ],
+   "expected": [
+    "supported",
+    "violated"
+   ],
+   "pass": true,
+   "note": "upstream op consumes held-out rows: upstream origin, not in-run"
+  },
+  "R1_isolation_terminal_fit": {
+   "observed": "violated",
+   "expected": "violated",
+   "pass": true,
+   "note": ""
+  },
+  "R1_isolation_parent_rows_excluded": {
+   "observed": "supported",
+   "expected": "supported",
+   "pass": true,
+   "note": ""
+  },
+  "R1_isolation_legitimate_prediction": {
+   "observed": "supported",
+   "expected": "supported",
+   "pass": true,
+   "note": ""
+  },
+  "R2_missing_lineage_missing": {
+   "observed": [
+    "unknown",
+    "unknown",
+    "unknown"
+   ],
+   "expected": [
+    "unknown",
+    "unknown",
+    "unknown"
+   ],
+   "pass": true,
+   "note": "review counterexample (empty reads, lineage not complete) must not pass"
+  },
+  "R2_missing_lineage_unspecified": {
+   "observed": [
+    "unknown",
+    "unknown",
+    "unknown"
+   ],
+   "expected": [
+    "unknown",
+    "unknown",
+    "unknown"
+   ],
+   "pass": true,
+   "note": "review counterexample (empty reads, lineage not complete) must not pass"
+  },
+  "R2_violation_retained_despite_gap": {
+   "observed": [
+    "violated",
+    1
+   ],
+   "expected": [
+    "violated",
+    1
+   ],
+   "pass": true,
+   "note": "recipient 0 is a documented read of a fit whose remaining lineage is missing"
+  },
+  "R2_values_unavailable_lineage_complete": {
+   "observed": [
+    "supported",
+    1
+   ],
+   "expected": [
+    "supported",
+    1
+   ],
+   "pass": true,
+   "note": "missing weights/logits alone do not make known fit membership unknown"
+  },
+  "R2_default_declare_is_unspecified": {
+   "observed": "unspecified",
+   "expected": "unspecified",
+   "pass": true,
+   "note": ""
+  },
+  "R2_declared_complete_requires_boundary": {
+   "observed": "AssertionError",
+   "expected": "AssertionError",
+   "pass": true,
+   "note": ""
+  },
+  "R2_v1_ledger_ops_treated_unspecified": {
+   "observed": "unknown",
+   "expected": "unknown",
+   "pass": true,
+   "note": "a v1 ledger without lineage metadata cannot yield supported"
+  },
+  "R3_no_generator_by_construction": {
+   "observed": [
+    "not_applicable",
+    null,
+    1
+   ],
+   "expected": [
+    "not_applicable",
+    null,
+    1
+   ],
+   "pass": true,
+   "note": ""
+  },
+  "R3_empty_generator_unmarked_is_unknown": {
+   "observed": [
+    "unknown",
+    null
+   ],
+   "expected": [
+    "unknown",
+    null
+   ],
+   "pass": true,
+   "note": ""
+  },
+  "R3_mixed_denominators": {
+   "observed": [
+    {
+     "supported": 1,
+     "violated": 0,
+     "unknown": 1,
+     "not_applicable": 1
+    },
+    "unknown",
+    null,
+    1
+   ],
+   "expected": [
+    {
+     "supported": 1,
+     "violated": 0,
+     "unknown": 1,
+     "not_applicable": 1
+    },
+    "unknown",
+    null,
+    1
+   ],
+   "pass": true,
+   "note": ""
+  },
+  "R3_boolean_compat": {
+   "observed": [
+    true,
+    false,
+    null,
+    null
+   ],
+   "expected": [
+    true,
+    false,
+    null,
+    null
+   ],
+   "pass": true,
+   "note": ""
+  },
+  "R3_cannot_mark_target_with_generator_as_free": {
+   "observed": "ValueError",
+   "expected": "ValueError",
+   "pass": true,
+   "note": ""
+  }
+ },
+ "all_v2_tests_pass": true,
+ "n_tests": 22,
+ "n_pass": 22,
+ "all_findings_reproduced": true,
+ "environment": {
+  "python": "3.12.3",
+  "checker": "c1_checker_v2 2026-12-06"
+ }
+}

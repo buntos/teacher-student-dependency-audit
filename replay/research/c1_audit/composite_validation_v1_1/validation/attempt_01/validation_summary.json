@@ -1,0 +1,177 @@
+{
+ "python": "python.exe",
+ "scenarios": {
+  "pass_full": {
+   "required_exit": 0,
+   "observed_exit": 0,
+   "required_verdict": "PASS",
+   "observed_verdict": "PASS",
+   "failed_criteria": [],
+   "skipped_criteria": [],
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "no_failed_criteria": true
+   },
+   "ok": true,
+   "wall_s": 11.3,
+   "output_sha256": {
+    "expected_tierL.json": "10908395f23d9aa219d0e96e9484a40b35251853664d2258f66d53610f2e8e00",
+    "expected_tierS.json": "ce4a55ad9f98f62092feedf48fb178ea31532d5303395df947ff1d1324dd7d55",
+    "per_instance_tierS.csv": "71dc6c37b825d3b6d6a93358eb7399351f28c3054d25c6b9a836d0b87f8c027c",
+    "results.json": "da2c1a37e11d45febfb6475cd0a623dfc5d2ac1a317154767c8c3b5227be2eea",
+    "tierL_B_per_instance.csv": "ae15726e3a2c0a2c23a535d8fceca91ee78d236cde38ef946d81be0c5159247c",
+    "tierL_export.json": "5333d9dbd0b3409619076d8e400653b2eb2b2a13c355aa302fa0bf663aa6b2ef"
+   }
+  },
+  "pass_portable_copy": {
+   "required_exit": 0,
+   "observed_exit": 0,
+   "required_verdict": "PASS",
+   "observed_verdict": "PASS",
+   "failed_criteria": [],
+   "skipped_criteria": [],
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "no_failed_criteria": true
+   },
+   "ok": true,
+   "wall_s": 11.9,
+   "output_sha256": {
+    "expected_tierL.json": "10908395f23d9aa219d0e96e9484a40b35251853664d2258f66d53610f2e8e00",
+    "expected_tierS.json": "ce4a55ad9f98f62092feedf48fb178ea31532d5303395df947ff1d1324dd7d55",
+    "per_instance_tierS.csv": "71dc6c37b825d3b6d6a93358eb7399351f28c3054d25c6b9a836d0b87f8c027c",
+    "results.json": "df10d355adb76966261f568d47877ef0e74db962996a2767ac7f209380b4fb0f",
+    "tierL_B_per_instance.csv": "ae15726e3a2c0a2c23a535d8fceca91ee78d236cde38ef946d81be0c5159247c",
+    "tierL_export.json": "5333d9dbd0b3409619076d8e400653b2eb2b2a13c355aa302fa0bf663aa6b2ef"
+   }
+  },
+  "injected_mismatch": {
+   "required_exit": 1,
+   "observed_exit": 1,
+   "required_verdict": "FAIL",
+   "observed_verdict": "FAIL",
+   "failed_criteria": [
+    "CV1_full_correct_tierS"
+   ],
+   "skipped_criteria": [],
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "fails:CV1_full_correct_tierS": true,
+    "only_injected_criterion_failed": true
+   },
+   "ok": true,
+   "wall_s": 11.5,
+   "output_sha256": {
+    "expected_tierL.json": "10908395f23d9aa219d0e96e9484a40b35251853664d2258f66d53610f2e8e00",
+    "expected_tierS.json": "9984fdfcf77ef4b735671954d4ceccb3bf08beda72c83d31960a55327f0c1b1e",
+    "per_instance_tierS.csv": "048f2eccad549a0cecf02a1aa2e53204fceb9ba8770b6124889dae88610fe370",
+    "results.json": "e3b70b16aa60f35d3b411b69a85800cb8f5a410f2e129253011d1908e8a6adc0",
+    "tierL_B_per_instance.csv": "ae15726e3a2c0a2c23a535d8fceca91ee78d236cde38ef946d81be0c5159247c",
+    "tierL_export.json": "5333d9dbd0b3409619076d8e400653b2eb2b2a13c355aa302fa0bf663aa6b2ef"
+   }
+  },
+  "coverage_vacuous": {
+   "required_exit": 1,
+   "observed_exit": 1,
+   "required_verdict": "FAIL",
+   "observed_verdict": "FAIL",
+   "failed_criteria": [
+    "coverage_tierS_fixtures_and_targets",
+    "coverage_tierS_cells"
+   ],
+   "skipped_criteria": [],
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "fails:coverage_tierS_fixtures_and_targets": true,
+    "fails:coverage_tierS_cells": true
+   },
+   "ok": true,
+   "wall_s": 11.4,
+   "output_sha256": {
+    "expected_tierL.json": "10908395f23d9aa219d0e96e9484a40b35251853664d2258f66d53610f2e8e00",
+    "expected_tierS.json": "bbb04f6b25e38a28475ded0990600a05181aa6299e8247f26417dfae7cbd05ff",
+    "per_instance_tierS.csv": "2657f73a433619e829aab4cf29c1652215ecaf6aae949b31d5a90cc5bad481e8",
+    "results.json": "7ad22bde12e45e1b0bfb379c89ced8d7c05268e29fae774630d1c07fef0ae4f8",
+    "tierL_B_per_instance.csv": "ae15726e3a2c0a2c23a535d8fceca91ee78d236cde38ef946d81be0c5159247c",
+    "tierL_export.json": "5333d9dbd0b3409619076d8e400653b2eb2b2a13c355aa302fa0bf663aa6b2ef"
+   }
+  },
+  "missing_dependency": {
+   "required_exit": 3,
+   "observed_exit": 3,
+   "required_verdict": "DEPENDENCY_MISSING",
+   "observed_verdict": "DEPENDENCY_MISSING",
+   "failed_criteria": null,
+   "skipped_criteria": null,
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "comparison_not_executed": true,
+    "fault_named": true
+   },
+   "ok": true,
+   "wall_s": 0.4,
+   "output_sha256": null
+  },
+  "hash_mismatch": {
+   "required_exit": 4,
+   "observed_exit": 4,
+   "required_verdict": "DEPENDENCY_HASH_MISMATCH",
+   "observed_verdict": "DEPENDENCY_HASH_MISMATCH",
+   "failed_criteria": null,
+   "skipped_criteria": null,
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "comparison_not_executed": true,
+    "fault_named": true
+   },
+   "ok": true,
+   "wall_s": 0.4,
+   "output_sha256": null
+  },
+  "skip_tier": {
+   "required_exit": 2,
+   "observed_exit": 2,
+   "required_verdict": "INCOMPLETE",
+   "observed_verdict": "INCOMPLETE",
+   "failed_criteria": [],
+   "skipped_criteria": [
+    "CV1_full_correct_tierL_B",
+    "CV2_variants_match_predictions_tierL_B",
+    "tierL_consistency_all_equal",
+    "coverage_tierL_B_records",
+    "coverage_tierL_consistency_items"
+   ],
+   "checks": {
+    "exit_code": true,
+    "gate_report_written_before_exit": true,
+    "verdict": true,
+    "skipped:CV1_full_correct_tierL_B": true,
+    "skipped:CV2_variants_match_predictions_tierL_B": true,
+    "skipped:tierL_consistency_all_equal": true,
+    "skipped:coverage_tierL_B_records": true,
+    "skipped:coverage_tierL_consistency_items": true,
+    "no_failed_criteria": true
+   },
+   "ok": true,
+   "wall_s": 1.4,
+   "output_sha256": {
+    "expected_tierS.json": "ce4a55ad9f98f62092feedf48fb178ea31532d5303395df947ff1d1324dd7d55",
+    "per_instance_tierS.csv": "71dc6c37b825d3b6d6a93358eb7399351f28c3054d25c6b9a836d0b87f8c027c",
+    "results.json": "91c90d18b1035a546bf301347044d24c0fa288b070b39cdfb70fc7d00739bc9c"
+   }
+  }
+ },
+ "all_ok": true
+}

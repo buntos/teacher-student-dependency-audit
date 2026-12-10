@@ -1,0 +1,4 @@
+{
+ "verdict": "DEPENDENCY_HASH_MISMATCH",
+ "exit_code": 4
+}

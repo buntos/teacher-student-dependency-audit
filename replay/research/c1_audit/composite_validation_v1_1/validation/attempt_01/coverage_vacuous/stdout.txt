@@ -1,0 +1,14 @@
+{
+ "CV1_full_correct_tierS": true,
+ "CV1_full_correct_tierL_B": true,
+ "CV2_variants_match_predictions_tierS": true,
+ "CV2_variants_match_predictions_tierL_B": true,
+ "CV3_no_unpredicted_differences": true,
+ "CV4_site_isolation": true,
+ "tierL_consistency_all_equal": true,
+ "frozen_C1_files_unchanged": true
+}
+{
+ "verdict": "FAIL",
+ "exit_code": 1
+}

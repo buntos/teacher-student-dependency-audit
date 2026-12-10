@@ -1,0 +1,90 @@
+{
+ "v1_outputs_dir": "composite_validation_v1/outputs",
+ "scenarios": {
+  "pass_full": {
+   "verdict": "PASS",
+   "exit_code": 0,
+   "byte_equal": {
+    "expected_tierS.json": true,
+    "expected_tierL.json": true,
+    "tierL_export.json": true,
+    "per_instance_tierS.csv": true,
+    "tierL_B_per_instance.csv": true
+   },
+   "scientific_sections_equal": {
+    "tierS": true,
+    "tierL_B": true,
+    "tierL_consistency": true,
+    "cv4": true,
+    "summary": true
+   },
+   "non_scientific": {
+    "environment": {
+     "v1": {
+      "python": "3.12.3",
+      "checker": "c1_checker_v2 2026-12-06"
+     },
+     "v1_1": {
+      "python": "3.12.3",
+      "checker": "c1_checker_v2 2026-12-06"
+     }
+    },
+    "wall_s": {
+     "v1": 15.0,
+     "v1_1": 10.8
+    },
+    "frozen_c1_sha256_equal": true,
+    "log_expectation_hashes_equal": true
+   },
+   "replay_packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0"
+   },
+   "all_scientific_equal": true
+  },
+  "pass_portable_copy": {
+   "verdict": "PASS",
+   "exit_code": 0,
+   "byte_equal": {
+    "expected_tierS.json": true,
+    "expected_tierL.json": true,
+    "tierL_export.json": true,
+    "per_instance_tierS.csv": true,
+    "tierL_B_per_instance.csv": true
+   },
+   "scientific_sections_equal": {
+    "tierS": true,
+    "tierL_B": true,
+    "tierL_consistency": true,
+    "cv4": true,
+    "summary": true
+   },
+   "non_scientific": {
+    "environment": {
+     "v1": {
+      "python": "3.12.3",
+      "checker": "c1_checker_v2 2026-12-06"
+     },
+     "v1_1": {
+      "python": "3.12.3",
+      "checker": "c1_checker_v2 2026-12-06"
+     }
+    },
+    "wall_s": {
+     "v1": 15.0,
+     "v1_1": 11.3
+    },
+    "frozen_c1_sha256_equal": true,
+    "log_expectation_hashes_equal": true
+   },
+   "replay_packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0"
+   },
+   "all_scientific_equal": true
+  }
+ },
+ "scientific_result_changed": false
+}

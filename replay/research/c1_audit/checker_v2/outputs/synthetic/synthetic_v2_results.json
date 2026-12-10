@@ -1,0 +1,1726 @@
+{
+ "label": "SYNTHETIC MECHANISM TESTS (checker v2) - not evidence about the historical runs",
+ "checker": "c1_checker_v2 2026-12-06",
+ "historical_freeze_verification": {
+  "rna_guided_wsi/protocol_freeze.json": {
+   "status": "matches",
+   "frozen_utc": "2026-11-20T23:13:38Z",
+   "items": {
+    "sha256": {
+     "file": "rna_guided_wsi/RNA_GUIDED_WSI_BASELINE_PROTOCOL.md",
+     "status": "matches"
+    },
+    "rgw_core_sha256": {
+     "file": "rna_guided_wsi/rgw_core.py",
+     "status": "matches"
+    },
+    "rgw_01_pilot_sha256": {
+     "file": "rna_guided_wsi/rgw_01_pilot.py",
+     "status": "matches"
+    },
+    "rgw_02_analysis_sha256": {
+     "file": "rna_guided_wsi/rgw_02_analysis.py",
+     "status": "matches"
+    },
+    "rgw_00_preflight_sha256": {
+     "file": "rna_guided_wsi/rgw_00_preflight.py",
+     "status": "matches"
+    }
+   }
+  },
+  "rna_guided_wsi_cv/protocol_freeze.json": {
+   "status": "matches",
+   "frozen_utc": "2026-11-21T09:57:23Z",
+   "items": {
+    "protocol": {
+     "file": "rna_guided_wsi_cv/RNA_GUIDED_WSI_CONTROLLED_PROTOCOL.md",
+     "status": "matches"
+    },
+    "cv_core": {
+     "file": "rna_guided_wsi_cv/cv_core.py",
+     "status": "matches"
+    },
+    "cv_01_run": {
+     "file": "rna_guided_wsi_cv/cv_01_run.py",
+     "status": "matches"
+    },
+    "cv_02_analysis": {
+     "file": "rna_guided_wsi_cv/cv_02_analysis.py",
+     "status": "matches"
+    },
+    "cv_00_preflight": {
+     "file": "rna_guided_wsi_cv/cv_00_preflight.py",
+     "status": "matches"
+    }
+   }
+  },
+  "rna_sparse_budget/sb_freeze.json": {
+   "status": "matches",
+   "frozen_utc": "2026-11-22T15:34:58Z",
+   "items": {
+    "protocol": {
+     "file": "rna_sparse_budget/SB1_PROTOCOL.md",
+     "status": "matches"
+    },
+    "sb_core": {
+     "file": "rna_sparse_budget/sb_core.py",
+     "status": "matches"
+    },
+    "sb_01_run": {
+     "file": "rna_sparse_budget/sb_01_run.py",
+     "status": "matches"
+    },
+    "sb_02_analysis": {
+     "file": "rna_sparse_budget/sb_02_analysis.py",
+     "status": "matches"
+    }
+   }
+  }
+ },
+ "frozen_v1_results_available": {
+  "round2": true,
+  "round3": true
+ },
+ "round2": {
+  "strict": {
+   "n_ops": 809,
+   "n_targets": 606,
+   "non_observed_ops": [],
+   "v1": {
+    "A": true,
+    "B": {
+     "B2": true
+    },
+    "C": {
+     "B2": true
+    },
+    "matches_frozen_v1_observed": true
+   },
+   "v2": {
+    "A": {
+     "status_within_run": "supported",
+     "status_upstream": "supported",
+     "run_n_direct": 0,
+     "run_n_direct_via_per_row_parent": 0
+    },
+    "B": {
+     "B2": {
+      "status": "supported",
+      "pass": true,
+      "counts": {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      "n_patient_in_generator_fit": 0,
+      "n_site_in_generator_fit": 0
+     }
+    },
+    "C": {
+     "B2": {
+      "broad": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      }
+     }
+    }
+   },
+   "expected_v2": {
+    "A": "supported",
+    "B": {
+     "B2": "supported"
+    },
+    "C_broad": {
+     "B2": "supported"
+    }
+   },
+   "observed_v2": {
+    "A": "supported",
+    "B": {
+     "B2": "supported"
+    },
+    "C_broad": {
+     "B2": "supported"
+    }
+   },
+   "v2_as_expected": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 0,
+     "C_v2_broad_violated": 0,
+     "same_findings": true
+    }
+   },
+   "supplementary_perturbations": {
+    "outer_test (assignments frozen; separate from recipient-label check)": {
+     "outer_labels_flipped_and_outer_RNA_permuted": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 0,
+       "student_norm": 0,
+       "student_coef": 0,
+       "rstar": 0,
+       "te_pred": 0
+      },
+      "any_training_artifact_changed": false,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "outer_WSI_features_perturbed (outer predictions excluded: they legitimately change)": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 0,
+       "student_norm": 0,
+       "student_coef": 0,
+       "rstar": 0
+      },
+      "any_training_artifact_changed": false,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "single_outer_label_flips (8 patients, one at a time)": {
+      "n": 8,
+      "n_any_training_artifact_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (assignments frozen)": {
+     "B2": {
+      "n": 30,
+      "target_changed": 0,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (teacher blocks recomputed)": null,
+    "recipient_data_and_label_replaced_key9 (assignments + teacher selections frozen)": {
+     "B2": {
+      "n": 30,
+      "generator_changed": 0,
+      "structural_B_flag": 0,
+      "flag_and_changed": 0,
+      "flag_but_unchanged": 0,
+      "changed_without_flag": 0
+     }
+    }
+   },
+   "perturbations_equal_frozen": true,
+   "seconds": 43.5
+  },
+  "recipient_label_selection": {
+   "n_ops": 357,
+   "n_targets": 606,
+   "non_observed_ops": [],
+   "v1": {
+    "A": true,
+    "B": {
+     "B2": true
+    },
+    "C": {
+     "B2": false
+    },
+    "matches_frozen_v1_observed": true
+   },
+   "v2": {
+    "A": {
+     "status_within_run": "supported",
+     "status_upstream": "supported",
+     "run_n_direct": 0,
+     "run_n_direct_via_per_row_parent": 0
+    },
+    "B": {
+     "B2": {
+      "status": "supported",
+      "pass": true,
+      "counts": {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      "n_patient_in_generator_fit": 0,
+      "n_site_in_generator_fit": 0
+     }
+    },
+    "C": {
+     "B2": {
+      "broad": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "model_fit": 606,
+        "select": 606
+       }
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "model_fit": 606,
+        "select": 606
+       }
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      }
+     }
+    }
+   },
+   "expected_v2": {
+    "A": "supported",
+    "B": {
+     "B2": "supported"
+    },
+    "C_broad": {
+     "B2": "violated"
+    }
+   },
+   "observed_v2": {
+    "A": "supported",
+    "B": {
+     "B2": "supported"
+    },
+    "C_broad": {
+     "B2": "violated"
+    }
+   },
+   "v2_as_expected": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    }
+   },
+   "supplementary_perturbations": {
+    "outer_test (assignments frozen; separate from recipient-label check)": {
+     "outer_labels_flipped_and_outer_RNA_permuted": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 0,
+       "student_norm": 0,
+       "student_coef": 0,
+       "rstar": 0,
+       "te_pred": 0
+      },
+      "any_training_artifact_changed": false,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "outer_WSI_features_perturbed (outer predictions excluded: they legitimately change)": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 0,
+       "student_norm": 0,
+       "student_coef": 0,
+       "rstar": 0
+      },
+      "any_training_artifact_changed": false,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "single_outer_label_flips (8 patients, one at a time)": {
+      "n": 8,
+      "n_any_training_artifact_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (assignments frozen)": {
+     "B2": {
+      "n": 30,
+      "target_changed": 0,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (teacher blocks recomputed)": null,
+    "recipient_data_and_label_replaced_key9 (assignments + teacher selections frozen)": {
+     "B2": {
+      "n": 30,
+      "generator_changed": 0,
+      "structural_B_flag": 0,
+      "flag_and_changed": 0,
+      "flag_but_unchanged": 0,
+      "changed_without_flag": 0
+     }
+    }
+   },
+   "perturbations_equal_frozen": true,
+   "seconds": 16.6
+  },
+  "outer_contamination": {
+   "n_ops": 725,
+   "n_targets": 606,
+   "non_observed_ops": [],
+   "v1": {
+    "A": false,
+    "B": {
+     "B2": true
+    },
+    "C": {
+     "B2": true
+    },
+    "matches_frozen_v1_observed": true
+   },
+   "v2": {
+    "A": {
+     "status_within_run": "violated",
+     "status_upstream": "supported",
+     "run_n_direct": 6,
+     "run_n_direct_via_per_row_parent": 0
+    },
+    "B": {
+     "B2": {
+      "status": "supported",
+      "pass": true,
+      "counts": {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      "n_patient_in_generator_fit": 0,
+      "n_site_in_generator_fit": 0
+     }
+    },
+    "C": {
+     "B2": {
+      "broad": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      }
+     }
+    }
+   },
+   "expected_v2": {
+    "A": "violated",
+    "B": {
+     "B2": "supported"
+    },
+    "C_broad": {
+     "B2": "supported"
+    }
+   },
+   "observed_v2": {
+    "A": "violated",
+    "B": {
+     "B2": "supported"
+    },
+    "C_broad": {
+     "B2": "supported"
+    }
+   },
+   "v2_as_expected": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 0,
+     "C_v2_broad_violated": 0,
+     "same_findings": true
+    }
+   },
+   "supplementary_perturbations": {
+    "outer_test (assignments frozen; separate from recipient-label check)": {
+     "outer_labels_flipped_and_outer_RNA_permuted": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 3,
+       "student_norm": 0,
+       "student_coef": 3,
+       "rstar": 0,
+       "te_pred": 3
+      },
+      "any_training_artifact_changed": true,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "outer_WSI_features_perturbed (outer predictions excluded: they legitimately change)": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 3,
+       "student_norm": 3,
+       "student_coef": 3,
+       "rstar": 0
+      },
+      "any_training_artifact_changed": true,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "single_outer_label_flips (8 patients, one at a time)": {
+      "n": 8,
+      "n_any_training_artifact_changed": 5
+     }
+    },
+    "recipient_label_flip_key9 (assignments frozen)": {
+     "B2": {
+      "n": 30,
+      "target_changed": 0,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (teacher blocks recomputed)": null,
+    "recipient_data_and_label_replaced_key9 (assignments + teacher selections frozen)": {
+     "B2": {
+      "n": 30,
+      "generator_changed": 0,
+      "structural_B_flag": 0,
+      "flag_and_changed": 0,
+      "flag_but_unchanged": 0,
+      "changed_without_flag": 0
+     }
+    }
+   },
+   "perturbations_equal_frozen": true,
+   "seconds": 41.7
+  },
+  "v2_analogue": {
+   "n_ops": 768,
+   "n_targets": 2424,
+   "non_observed_ops": [],
+   "v1": {
+    "A": true,
+    "B": {
+     "B2": true,
+     "A6": true,
+     "B2w": false,
+     "A4": true
+    },
+    "C": {
+     "B2": false,
+     "A6": false,
+     "B2w": false,
+     "A4": false
+    },
+    "matches_frozen_v1_observed": true
+   },
+   "v2": {
+    "A": {
+     "status_within_run": "supported",
+     "status_upstream": "supported",
+     "run_n_direct": 0,
+     "run_n_direct_via_per_row_parent": 0
+    },
+    "B": {
+     "B2": {
+      "status": "supported",
+      "pass": true,
+      "counts": {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      "n_patient_in_generator_fit": 0,
+      "n_site_in_generator_fit": 0
+     },
+     "A6": {
+      "status": "supported",
+      "pass": true,
+      "counts": {
+       "supported": 606,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      "n_patient_in_generator_fit": 0,
+      "n_site_in_generator_fit": 0
+     },
+     "B2w": {
+      "status": "violated",
+      "pass": false,
+      "counts": {
+       "supported": 207,
+       "violated": 399,
+       "unknown": 0,
+       "not_applicable": 0
+      },
+      "n_patient_in_generator_fit": 399,
+      "n_site_in_generator_fit": 399
+     },
+     "A4": {
+      "status": "not_applicable",
+      "pass": null,
+      "counts": {
+       "supported": 0,
+       "violated": 0,
+       "unknown": 0,
+       "not_applicable": 606
+      },
+      "n_patient_in_generator_fit": 0,
+      "n_site_in_generator_fit": 0
+     }
+    },
+    "C": {
+     "B2": {
+      "broad": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "membership": 606,
+        "model_fit": 606,
+        "select": 606,
+        "teacher_assignment": 606
+       }
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "model_fit": 606,
+        "select": 606
+       }
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      }
+     },
+     "A6": {
+      "broad": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "membership": 606,
+        "model_fit": 606,
+        "select": 606,
+        "teacher_assignment": 606
+       }
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "model_fit": 606,
+        "select": 606
+       }
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 606,
+        "violated": 0,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "supported",
+        "status_in_run": "supported",
+        "status_upstream": "supported"
+       },
+       "pathways": {}
+      }
+     },
+     "B2w": {
+      "broad": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "membership": 606,
+        "model_fit": 606,
+        "select": 606,
+        "target_construct": 606,
+        "teacher_assignment": 606
+       }
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "model_fit": 606,
+        "select": 606,
+        "target_construct": 606
+       }
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "model_fit": 606,
+        "target_construct": 606
+       }
+      }
+     },
+     "A4": {
+      "broad": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "own_label_direct": 606
+       }
+      },
+      "fixed_partitions": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "own_label_direct": 606
+       }
+      },
+      "fixed_partitions_and_selection": {
+       "status_counts": {
+        "supported": 0,
+        "violated": 606,
+        "unknown": 0,
+        "not_applicable": 0
+       },
+       "aggregate": {
+        "status": "violated",
+        "status_in_run": "violated",
+        "status_upstream": "supported"
+       },
+       "pathways": {
+        "own_label_direct": 606
+       }
+      }
+     }
+    }
+   },
+   "expected_v2": {
+    "A": "supported",
+    "B": {
+     "B2": "supported",
+     "B2w": "violated",
+     "A4": "not_applicable",
+     "A6": "supported"
+    },
+    "C_broad": {
+     "B2": "violated",
+     "B2w": "violated",
+     "A4": "violated",
+     "A6": "violated"
+    }
+   },
+   "observed_v2": {
+    "A": "supported",
+    "B": {
+     "B2": "supported",
+     "B2w": "violated",
+     "A4": "not_applicable",
+     "A6": "supported"
+    },
+    "C_broad": {
+     "B2": "violated",
+     "B2w": "violated",
+     "A4": "violated",
+     "A6": "violated"
+    }
+   },
+   "v2_as_expected": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "A6": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "B2w": {
+     "B_v1_pass": false,
+     "B_v2_status": "violated",
+     "B_v1_n_patient_in_fit": 399,
+     "B_v2_n_patient_in_fit": 399,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "A4": {
+     "B_v1_pass": true,
+     "B_v2_status": "not_applicable",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    }
+   },
+   "supplementary_perturbations": {
+    "outer_test (assignments frozen; separate from recipient-label check)": {
+     "outer_labels_flipped_and_outer_RNA_permuted": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 0,
+       "student_norm": 0,
+       "student_coef": 0,
+       "rstar": 0,
+       "te_pred": 0
+      },
+      "any_training_artifact_changed": false,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "outer_WSI_features_perturbed (outer predictions excluded: they legitimately change)": {
+      "n_changed": {
+       "teacher_targets": 0,
+       "teacher_selection": 0,
+       "student_config": 0,
+       "student_norm": 0,
+       "student_coef": 0,
+       "rstar": 0
+      },
+      "any_training_artifact_changed": false,
+      "max_abs_teacher_target_change": 0.0
+     },
+     "single_outer_label_flips (8 patients, one at a time)": {
+      "n": 8,
+      "n_any_training_artifact_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (assignments frozen)": {
+     "B2": {
+      "n": 30,
+      "target_changed": 0,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     },
+     "A6": {
+      "n": 30,
+      "target_changed": 1,
+      "selection_changed": 1,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     },
+     "B2w": {
+      "n": 30,
+      "target_changed": 30,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 30,
+      "blocks_changed": 0
+     },
+     "A4": {
+      "n": 30,
+      "target_changed": 30,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 30,
+      "blocks_changed": 0
+     }
+    },
+    "recipient_label_flip_key9 (teacher blocks recomputed)": {
+     "B2": {
+      "n": 30,
+      "target_changed": 0,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     },
+     "A6": {
+      "n": 30,
+      "target_changed": 1,
+      "selection_changed": 1,
+      "target_changed_without_selection_change": 0,
+      "blocks_changed": 0
+     },
+     "B2w": {
+      "n": 30,
+      "target_changed": 30,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 30,
+      "blocks_changed": 0
+     },
+     "A4": {
+      "n": 30,
+      "target_changed": 30,
+      "selection_changed": 0,
+      "target_changed_without_selection_change": 30,
+      "blocks_changed": 0
+     }
+    },
+    "recipient_data_and_label_replaced_key9 (assignments + teacher selections frozen)": {
+     "B2": {
+      "n": 30,
+      "generator_changed": 0,
+      "structural_B_flag": 0,
+      "flag_and_changed": 0,
+      "flag_but_unchanged": 0,
+      "changed_without_flag": 0
+     },
+     "A6": {
+      "n": 30,
+      "generator_changed": 0,
+      "structural_B_flag": 0,
+      "flag_and_changed": 0,
+      "flag_but_unchanged": 0,
+      "changed_without_flag": 0
+     },
+     "B2w": {
+      "n": 30,
+      "generator_changed": 21,
+      "structural_B_flag": 21,
+      "flag_and_changed": 21,
+      "flag_but_unchanged": 0,
+      "changed_without_flag": 0
+     }
+    }
+   },
+   "perturbations_equal_frozen": true,
+   "seconds": 31.5
+  }
+ },
+ "round3": {
+  "v2_analogue": {
+   "A_v2": "supported",
+   "expected_v2": {
+    "B": {
+     "B2": "supported",
+     "B2w": "violated",
+     "A6": "supported",
+     "A4": "not_applicable"
+    },
+    "C_broad": {
+     "B2": "violated",
+     "B2w": "violated",
+     "A6": "violated",
+     "A4": "violated"
+    },
+    "C_fixed_sel_violated": {
+     "B2": false,
+     "A6": false,
+     "B2w": true,
+     "A4": true
+    }
+   },
+   "observed_v2": {
+    "B": {
+     "B2": "supported",
+     "B2w": "violated",
+     "A6": "supported",
+     "A4": "not_applicable"
+    },
+    "C_broad": {
+     "B2": "violated",
+     "B2w": "violated",
+     "A6": "violated",
+     "A4": "violated"
+    },
+    "C_fixed_sel_violated": {
+     "B2": false,
+     "A6": false,
+     "B2w": true,
+     "A4": true
+    }
+   },
+   "v2_as_expected": true,
+   "views_v2_equal_v1_counts": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "A6": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "B2w": {
+     "B_v1_pass": false,
+     "B_v2_status": "violated",
+     "B_v1_n_patient_in_fit": 399,
+     "B_v2_n_patient_in_fit": 399,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "A4": {
+     "B_v1_pass": true,
+     "B_v2_status": "not_applicable",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    }
+   },
+   "v2_B": {
+    "B2": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "A6": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "B2w": {
+     "status": "violated",
+     "counts": {
+      "supported": 207,
+      "violated": 399,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 399
+    },
+    "A4": {
+     "status": "not_applicable",
+     "counts": {
+      "supported": 0,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 606
+     },
+     "n_patient_in_generator_fit": 0
+    }
+   },
+   "v2_C_fixed_partitions_and_selection": {
+    "B2": {
+     "status_counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {}
+    },
+    "A6": {
+     "status_counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {}
+    },
+    "B2w": {
+     "status_counts": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {
+      "model_fit": 606,
+      "target_construct": 606
+     }
+    },
+    "A4": {
+     "status_counts": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {
+      "own_label_direct": 606
+     }
+    }
+   },
+   "v1_equal_frozen": true,
+   "perturb_recipient_data_and_label_generator": {
+    "B2": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    },
+    "A6": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    },
+    "B2w": {
+     "n": 30,
+     "generator_changed": 19,
+     "structural_B_flag": 19,
+     "flag_and_changed": 19,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    }
+   },
+   "perturb_recipient_label_own_target": {
+    "B2": {
+     "n": 30,
+     "target_changed": 0,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 0,
+     "blocks_changed": 0
+    },
+    "A6": {
+     "n": 30,
+     "target_changed": 5,
+     "selection_changed": 5,
+     "target_changed_without_selection_change": 0,
+     "blocks_changed": 0
+    },
+    "B2w": {
+     "n": 30,
+     "target_changed": 30,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 30,
+     "blocks_changed": 0
+    },
+    "A4": {
+     "n": 30,
+     "target_changed": 30,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 30,
+     "blocks_changed": 0
+    }
+   },
+   "B2w_generator_changed_vs_v2_violated": {
+    "generator_changed": 19,
+    "n": 30,
+    "v2_B2w_status": "violated"
+   },
+   "perturbations_equal_frozen": true
+  },
+  "pooled_within_block": {
+   "A_v2": "supported",
+   "expected_v2": {
+    "B": {
+     "B2": "supported",
+     "B2w": "supported",
+     "A6": "supported",
+     "A4": "not_applicable"
+    },
+    "C_broad": {
+     "B2": "violated",
+     "B2w": "violated",
+     "A6": "violated"
+    },
+    "C_fixed_sel_violated": {
+     "B2": false,
+     "A6": false,
+     "B2w": true,
+     "A4": true
+    }
+   },
+   "observed_v2": {
+    "B": {
+     "B2": "supported",
+     "B2w": "supported",
+     "A6": "supported",
+     "A4": "not_applicable"
+    },
+    "C_broad": {
+     "B2": "violated",
+     "B2w": "violated",
+     "A6": "violated"
+    },
+    "C_fixed_sel_violated": {
+     "B2": false,
+     "A6": false,
+     "B2w": true,
+     "A4": true
+    }
+   },
+   "v2_as_expected": true,
+   "views_v2_equal_v1_counts": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "A6": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "A4": {
+     "B_v1_pass": true,
+     "B_v2_status": "not_applicable",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    },
+    "B2w": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    }
+   },
+   "v2_B": {
+    "B2": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "A6": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "A4": {
+     "status": "not_applicable",
+     "counts": {
+      "supported": 0,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 606
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "B2w": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    }
+   },
+   "v2_C_fixed_partitions_and_selection": {
+    "B2": {
+     "status_counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {}
+    },
+    "A6": {
+     "status_counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {}
+    },
+    "A4": {
+     "status_counts": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {
+      "own_label_direct": 606
+     }
+    },
+    "B2w": {
+     "status_counts": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {
+      "target_construct": 606
+     }
+    }
+   },
+   "v1_equal_frozen": true,
+   "perturb_recipient_data_and_label_generator": {
+    "B2": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    },
+    "A6": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    },
+    "B2w": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    }
+   },
+   "perturb_recipient_label_own_target": {
+    "B2": {
+     "n": 30,
+     "target_changed": 0,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 0,
+     "blocks_changed": 0
+    },
+    "A6": {
+     "n": 30,
+     "target_changed": 5,
+     "selection_changed": 5,
+     "target_changed_without_selection_change": 0,
+     "blocks_changed": 0
+    },
+    "A4": {
+     "n": 30,
+     "target_changed": 30,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 30,
+     "blocks_changed": 0
+    },
+    "B2w": {
+     "n": 30,
+     "target_changed": 30,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 30,
+     "blocks_changed": 0
+    }
+   },
+   "B2w_generator_changed_vs_v2_violated": {
+    "generator_changed": 0,
+    "n": 30,
+    "v2_B2w_status": "supported"
+   },
+   "perturbations_equal_frozen": true
+  },
+  "nested_within_block": {
+   "A_v2": "supported",
+   "expected_v2": {
+    "B": {
+     "B2": "supported",
+     "B2w": "supported",
+     "A6": "supported"
+    },
+    "C_broad": {
+     "B2": "supported",
+     "A6": "supported",
+     "B2w": "violated"
+    },
+    "C_fixed_sel_violated": {}
+   },
+   "observed_v2": {
+    "B": {
+     "B2": "supported",
+     "B2w": "supported",
+     "A6": "supported"
+    },
+    "C_broad": {
+     "B2": "supported",
+     "A6": "supported",
+     "B2w": "violated"
+    },
+    "C_fixed_sel_violated": {}
+   },
+   "v2_as_expected": true,
+   "views_v2_equal_v1_counts": true,
+   "v1_vs_v2_same_graph": {
+    "B2": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 0,
+     "C_v2_broad_violated": 0,
+     "same_findings": true
+    },
+    "A6": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 0,
+     "C_v2_broad_violated": 0,
+     "same_findings": true
+    },
+    "B2w": {
+     "B_v1_pass": true,
+     "B_v2_status": "supported",
+     "B_v1_n_patient_in_fit": 0,
+     "B_v2_n_patient_in_fit": 0,
+     "C_v1_flagged": 606,
+     "C_v2_broad_violated": 606,
+     "same_findings": true
+    }
+   },
+   "v2_B": {
+    "B2": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "A6": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    },
+    "B2w": {
+     "status": "supported",
+     "counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "n_patient_in_generator_fit": 0
+    }
+   },
+   "v2_C_fixed_partitions_and_selection": {
+    "B2": {
+     "status_counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {}
+    },
+    "A6": {
+     "status_counts": {
+      "supported": 606,
+      "violated": 0,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {}
+    },
+    "B2w": {
+     "status_counts": {
+      "supported": 0,
+      "violated": 606,
+      "unknown": 0,
+      "not_applicable": 0
+     },
+     "pathways": {
+      "target_construct": 606
+     }
+    }
+   },
+   "v1_equal_frozen": true,
+   "perturb_recipient_data_and_label_generator": {
+    "B2": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    },
+    "A6": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    },
+    "B2w": {
+     "n": 30,
+     "generator_changed": 0,
+     "structural_B_flag": 0,
+     "flag_and_changed": 0,
+     "flag_but_unchanged": 0,
+     "changed_without_flag": 0
+    }
+   },
+   "perturb_recipient_label_own_target": {
+    "B2": {
+     "n": 30,
+     "target_changed": 0,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 0,
+     "blocks_changed": 0
+    },
+    "A6": {
+     "n": 30,
+     "target_changed": 0,
+     "selection_changed": 14,
+     "target_changed_without_selection_change": 0,
+     "blocks_changed": 0
+    },
+    "B2w": {
+     "n": 30,
+     "target_changed": 30,
+     "selection_changed": 0,
+     "target_changed_without_selection_change": 30,
+     "blocks_changed": 0
+    }
+   },
+   "B2w_generator_changed_vs_v2_violated": {
+    "generator_changed": 0,
+    "n": 30,
+    "v2_B2w_status": "supported"
+   },
+   "perturbations_equal_frozen": true
+  }
+ },
+ "all_v2_as_expected": true,
+ "environment": {
+  "python": "3.12.3",
+  "numpy": "2.5.2",
+  "scipy": "1.18.0",
+  "sklearn": "1.9.0"
+ },
+ "wall_s": 200.8
+}

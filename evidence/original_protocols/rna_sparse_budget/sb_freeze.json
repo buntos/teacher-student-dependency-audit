@@ -1,0 +1,8 @@
+{
+ "protocol": "5818156fac094508b6d3da8e62a4d4eb8c6e34adf3bb6b19d5a840e7e10fa635",
+ "sb_core": "4aa56534037b0f645680944aacb04be0a832aefe5b5c80b187b8a106f2dbf9ca",
+ "sb_01_run": "9950107f3e2b537b951cc8d95ea120db9f2ebf6f2778f7baea764df10c658746",
+ "sb_02_analysis": "d5f8e340961d0ff6e6c23b7fcd1f1722d0d65512a347662b79132393bde9eaf4",
+ "frozen_utc": "2026-11-22T15:34:58Z",
+ "bench_predictions": "discarded, never scored"
+}

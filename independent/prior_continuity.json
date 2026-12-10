@@ -1,0 +1,172 @@
+{
+  "prior_v1_files_equal": {
+    "run_comparison.py": true,
+    "freeze_manifest.json": true,
+    "comparison_report.md": true,
+    "PROTOCOL.md": true,
+    "variants.py": true,
+    "freeze.py": true,
+    "fixtures/F5a_missing_lineage_off_path.json": true,
+    "fixtures/build_fixtures.py": true,
+    "fixtures/F7_terminal_pooled_fit.json": true,
+    "fixtures/F4a_pooled_label_selection.json": true,
+    "fixtures/F5b_missing_lineage_on_path.json": true,
+    "fixtures/F5c_generator_lineage_partial.json": true,
+    "fixtures/F1_valid_grouped_oof.json": true,
+    "fixtures/F4b_stratified_partition.json": true,
+    "fixtures/F3_cross_block_reassignment.json": true,
+    "fixtures/F5d_reassignment_with_generator_gap.json": true,
+    "fixtures/F2_site_only.json": true,
+    "fixtures/F6_hard_label_no_generator.json": true,
+    "reference/oracle.py": true,
+    "outputs/tierL_export.json": true,
+    "outputs/tierL_B_per_instance.csv": true,
+    "outputs/expected_tierL.json": true,
+    "outputs/per_instance_tierS.csv": true,
+    "outputs/results.json": true,
+    "outputs/expected_tierS.json": true
+  },
+  "all_equal": true,
+  "prior_independent_results_sha256": "b13c26ca7dfb7400752427835b2afed87ac5102bdd4d602bcb02411c88537ae0",
+  "prior_independent_results": {
+    "archive_sha256": "71cbcd30ec8a36b98d4d5eaec1dc43c236f3aaf8171faa6e7824d632df30057f",
+    "freeze_files": {
+      "PROTOCOL.md": true,
+      "fixtures/F1_valid_grouped_oof.json": true,
+      "fixtures/F2_site_only.json": true,
+      "fixtures/F3_cross_block_reassignment.json": true,
+      "fixtures/F4a_pooled_label_selection.json": true,
+      "fixtures/F4b_stratified_partition.json": true,
+      "fixtures/F5a_missing_lineage_off_path.json": true,
+      "fixtures/F5b_missing_lineage_on_path.json": true,
+      "fixtures/F5c_generator_lineage_partial.json": true,
+      "fixtures/F5d_reassignment_with_generator_gap.json": true,
+      "fixtures/F6_hard_label_no_generator.json": true,
+      "fixtures/F7_terminal_pooled_fit.json": true,
+      "fixtures/build_fixtures.py": true,
+      "reference/oracle.py": true,
+      "run_comparison.py": true,
+      "variants.py": true
+    },
+    "independent_small": {
+      "targets": 135,
+      "properties_per_target": 7,
+      "status_mismatches": [],
+      "coverage_mismatches": [],
+      "spec_fit_rows_vs_graph_mismatches": []
+    },
+    "independent_large": {
+      "rows": 10908,
+      "export_instance_set_matches": true,
+      "mismatches": [],
+      "by_construction_arm": {
+        "round2:strict:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round2:recipient_label_selection:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round2:outer_contamination:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round2:v2_analogue:A4": {
+          "n": 606,
+          "patient_not_applicable": 606,
+          "site_only": 0
+        },
+        "round2:v2_analogue:A6": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round2:v2_analogue:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round2:v2_analogue:B2w": {
+          "n": 606,
+          "patient_supported": 207,
+          "site_only": 0,
+          "patient_violated": 399
+        },
+        "round3:v2_analogue:A4": {
+          "n": 606,
+          "patient_not_applicable": 606,
+          "site_only": 0
+        },
+        "round3:v2_analogue:A6": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:v2_analogue:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:v2_analogue:B2w": {
+          "n": 606,
+          "patient_supported": 207,
+          "site_only": 0,
+          "patient_violated": 399
+        },
+        "round3:pooled_within_block:A4": {
+          "n": 606,
+          "patient_not_applicable": 606,
+          "site_only": 0
+        },
+        "round3:pooled_within_block:A6": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:pooled_within_block:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:pooled_within_block:B2w": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:nested_within_block:A6": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:nested_within_block:B2": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        },
+        "round3:nested_within_block:B2w": {
+          "n": 606,
+          "patient_supported": 606,
+          "site_only": 0
+        }
+      }
+    },
+    "consistency_item_counts": {
+      "A": 7,
+      "B": 18,
+      "C": 42
+    },
+    "small_csv_rows": 6615,
+    "small_variant_prediction_mismatches": 0,
+    "table_checks": {
+      "unknown_F5_property_cells": 86,
+      "F6_A4_not_applicable_cells": 18,
+      "F6_A4u_unknown_cells": 18,
+      "full_property_cells": 945,
+      "unique_outer_fixture_origin_verdicts": 22
+    }
+  }
+}

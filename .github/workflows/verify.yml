@@ -1,0 +1,39 @@
+name: verify
+
+# Metadata-only checks on synthetic graphs and saved aggregate evidence.
+# No medical data, no dataset downloads, no model fitting.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Provenance and public manifest
+        run: python -B tools/verify_provenance.py
+      - name: Protocol identity
+        run: python -B tools/verify_protocols.py
+      - name: Saved evidence (manifest, pinned files, aggregate arithmetic)
+        run: python verify_saved_evidence.py
+      - name: Checker v3 regression checks (no fitting)
+        run: python -B checker_v3/verify_revision.py "$RUNNER_TEMP/new-validation.json"
+      - name: Historical independent calculation, exact bytes
+        run: python -B independent/replay_independent.py "$RUNNER_TEMP/new-independent.json"
+      - name: Minimal synthetic example
+        run: |
+          python -B checker_v3/c1_checker_v3.py replay/research/c1_audit/composite_validation_v1/fixtures/F3_cross_block_reassignment.json > "$RUNNER_TEMP/f3-profile.json"
+          python -B -c "import json,sys; d=json.load(open(sys.argv[1])); c=d['B']['B2w']['counts']; assert (c['violated'], c['supported']) == (4, 5), c; print('F3 B2w:', c)" "$RUNNER_TEMP/f3-profile.json"
+      - name: Tree unchanged by the checks
+        run: git status --porcelain && test -z "$(git status --porcelain)"

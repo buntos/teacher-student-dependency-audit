@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+# outputs of documented commands (always written to new paths)
+new-*.json
+out/
+outputs-local/
+# regenerated figure (artwork is not distributed)
+assets/fig2_views.png
+# never commit data or credentials
+*.npz
+*.npy
+*.h5
+*.pt
+.env
+*.pem
+*.key
